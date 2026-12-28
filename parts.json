@@ -22,7 +22,7 @@
       "css_class": "btn primary tap",
       "tap": "always a button",
       "rule": "The main action",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "B1",
@@ -30,7 +30,7 @@
       "css_class": "btn ring tap",
       "tap": "always a button",
       "rule": "The one special action on a screen. Needs js/ring.js",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "B2",
@@ -38,7 +38,7 @@
       "css_class": "btn secondary tap",
       "tap": "always a button",
       "rule": "Every other action. Add small for the small size",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "B6",
@@ -54,7 +54,7 @@
       "css_class": "modal",
       "tap": "X, tap outside, Escape",
       "rule": "Wide screens only: S1 becomes a white card in the middle",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "F3",
@@ -62,7 +62,7 @@
       "css_class": "field",
       "tap": "typed in",
       "rule": "Same height as a button. Wrong = red line and the reason in words",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "C10",
@@ -70,7 +70,7 @@
       "css_class": "finder",
       "tap": "a link to the account",
       "rule": "Always a circle, no seal. No photo = the person icon. Kinspeople are always the C6 tile with the seal",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "N5",
@@ -78,7 +78,7 @@
       "css_class": "profile-pill gl1 tap",
       "tap": "opens N6",
       "rule": "Top right when signed in. Twin of the logo pill. From the designer",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "N6",
@@ -86,7 +86,7 @@
       "css_class": "menu",
       "tap": "each line is a link",
       "rule": "Profile, Home, Saved, Messages, Bookings. From the designer",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "B7",
@@ -94,7 +94,7 @@
       "css_class": "btn google tap",
       "tap": "always a button",
       "rule": "Sign in only. Keep the look Google requires",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "C1",
@@ -191,6 +191,110 @@
       "tap": "can be a button or not",
       "rule": "If it can be tapped: <button>, class tap, and the down arrow at the end",
       "status": "approved"
+    },
+    {
+      "code": "N4",
+      "name": "Tabs",
+      "css_class": "tabs",
+      "tap": "always buttons",
+      "rule": "Switches between lists on one page",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "N7",
+      "name": "Page Bar",
+      "css_class": "bar",
+      "tap": "the arrow is a button",
+      "rule": "Every page that is not a tab",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "N8",
+      "name": "Dock",
+      "css_class": "dock",
+      "tap": "holds the main button",
+      "rule": "The main action, always last",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "K0",
+      "name": "Panel",
+      "css_class": "panel",
+      "tap": "no",
+      "rule": "A white block on a page",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "K1",
+      "name": "Booking",
+      "css_class": "booking + facts",
+      "tap": "no",
+      "rule": "Who, what, when, where, how much",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "T1",
+      "name": "Status Tag",
+      "css_class": "tag good|wait|bad",
+      "tap": "no",
+      "rule": "The state of a booking, always with a word",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "B8",
+      "name": "Danger",
+      "css_class": "btn secondary danger",
+      "tap": "always a button",
+      "rule": "Cancel, leave, delete, report",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "B9",
+      "name": "SOS",
+      "css_class": "btn sos",
+      "tap": "always a button",
+      "rule": "Only while two people are together",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "F4",
+      "name": "Steps",
+      "css_class": "steps",
+      "tap": "no",
+      "rule": "Progress in a short setup",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "H1",
+      "name": "Heart Rating",
+      "css_class": "hearts",
+      "tap": "always buttons",
+      "rule": "Feedback, 1 to 5",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "M2",
+      "name": "Message",
+      "css_class": "msg, msg me",
+      "tap": "no",
+      "rule": "Chat",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "P1",
+      "name": "PIN",
+      "css_class": "pin",
+      "tap": "no",
+      "rule": "Start: both people swap a PIN",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "P2",
+      "name": "Timer",
+      "css_class": "clock",
+      "tap": "no",
+      "rule": "Time left together",
+      "status": "combined by rule: use it"
     }
   ],
   "states": {

@@ -4,8 +4,8 @@
 .sheet { position: fixed; z-index: 101; inset: auto 0 0; box-sizing: border-box; max-height: 92dvh; overflow-y: auto; overscroll-behavior: contain; padding: 0 16px max(24px, env(safe-area-inset-bottom)); border-radius: 28px 28px 0 0; background: var(--page); color: var(--navy); box-shadow: 0 -8px 40px rgb(0 0 0/.25); }
 .sheet::before { content: ""; display: block; width: 40px; height: 6px; margin: 12px auto 0; border-radius: 3px; background: rgb(0 13 51/.22); }
 .sheet > header { display: flex; align-items: center; justify-content: space-between; margin: 4px 0 14px; }
-.sheet h2 { margin: 0; font: 600 20px/26px var(--font); letter-spacing: -.02em; }
-.sheet h3 { margin: 0 0 10px; font: 600 16px/22px var(--font); letter-spacing: -.02em; }
+.sheet h2 { margin: 0; font: var(--p-heading); letter-spacing: -.02em; }
+.sheet h3 { margin: 0 0 8px; font: var(--p-name); letter-spacing: -.02em; }
 .sheet section { margin-bottom: 22px; }
 .sheet .actions { position: sticky; bottom: 0; display: flex; gap: 10px; margin: 0 -16px; padding: 10px 16px 0; background: linear-gradient(to top, var(--page) calc(100% - 10px), transparent); } .sheet .actions .primary { flex: 1; }
 
@@ -21,13 +21,13 @@
 /* F2 Choice: one option in a sheet, with how many results it gives. One choice per group; tap it again to take it off. Chosen = navy (aria-pressed). No results = off, it can't be tapped.
    No circles: every group works the same way, so there is nothing to tell apart. */
 .choices { display: flex; flex-wrap: wrap; gap: 8px; }
-.btn.choice { height: 40px; padding: 0 14px; font-size: 15px; gap: 6px; } .btn.choice small { font: 500 13px/1 var(--font); opacity: .65; }
+.btn.choice { height: 40px; padding: 0 14px; gap: 8px; } .btn.choice small { font: 400 13px/1 var(--font); opacity: .8; }
 .btn.choice .heart, .btn.small .heart { width: 14px; height: 14px; margin: 0 -1px 0 0; }
 
 /* L1 Row: a white line in a list. Text on the left, value on the right. From Kinsmusic's Language sheet. */
 .rows { display: flex; flex-direction: column; gap: 8px; }
 .row { box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; width: 100%; height: 52px; padding: 0 16px; border: 0; border-radius: 18px; background: var(--white); color: var(--navy); font: 600 16px/22px var(--font); letter-spacing: -.02em; text-align: left; box-shadow: 0 1px 4px rgb(0 0 0/.04); }
-.row small { font: 500 14px/20px var(--font); color: var(--quiet); }
+.row small { font: var(--p-help); color: var(--quiet); }
 
 /* S2 Modal: only for wide screens (tablet, desktop), where S1 becomes a white card in the middle. On phones it is always S1.
    class="sheet form" on phones, class="modal form" on wide screens. Same content inside. */
@@ -38,18 +38,18 @@
 /* With the keyboard open the sheet scrolls, so the field being typed in is always visible. */
 .form .logo { display: block; height: 28px; margin: 0 auto 20px; }
 .form .host { position: relative; display: block; width: 72px; height: 72px; margin: 0 auto 14px; }
-.form h2 { display: block; margin: 0; font: 600 22px/28px var(--font); letter-spacing: -.02em; }
-.form p { margin: 6px 0 18px; font: 400 15px/21px var(--font); color: var(--quiet); text-wrap: balance; }
-.form p.note { margin: 12px 0 0; font: 400 13px/19px var(--font); } .form a { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
-.or { display: flex; align-items: center; gap: 12px; margin: 16px 0; font: 400 13px/18px var(--font); color: var(--quiet); } .or::before, .or::after { content: ""; flex: 1; height: 1px; background: rgb(0 13 51/.12); }
+.form h2 { display: block; margin: 0; font: var(--p-heading); letter-spacing: -.02em; }
+.form p { margin: 6px 0 18px; font: var(--p-body); color: var(--quiet); text-wrap: balance; }
+.form p.note { margin: 12px 0 0; font: var(--p-help); } .form a { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
+.or { display: flex; align-items: center; gap: 12px; margin: 16px 0; font: var(--p-help); color: var(--quiet); } .or::before, .or::after { content: ""; flex: 1; height: 1px; background: rgb(0 13 51/.12); }
 
 /* F3 Field: one line to type in, same height and shape as the buttons. Wrong = a red line and the reason under it, in words. */
 .field { position: relative; display: block; margin-bottom: 10px; }
 .field > svg { position: absolute; left: 18px; top: 15px; width: 18px; height: 18px; color: var(--quiet); pointer-events: none; }
 .field input { box-sizing: border-box; width: 100%; height: 48px; padding: 0 18px 0 46px; border: 0; border-radius: var(--round); background: rgb(0 13 51/.06); color: var(--navy); font: 500 16px/20px var(--font); letter-spacing: -.02em; outline: 0; }
 .field input::placeholder { color: var(--quiet); opacity: 1; font-weight: 400; } .field input:focus-visible { background: rgb(0 13 51/.1); }
-.field input[aria-invalid="true"] { box-shadow: inset 0 0 0 1.5px #c0262d; }
-.field-error { display: block; margin: -2px 18px 12px; font: 500 13px/18px var(--font); color: #c0262d; text-align: left; }
+.field input[aria-invalid="true"] { box-shadow: inset 0 0 0 1.5px var(--bad); }
+.field-error { display: block; margin: -2px 18px 12px; font: var(--p-help); color: var(--bad); text-align: left; }
 
 /* B7 Google Button: Google's own look (white, grey line, #1f1f1f text), required by Google. */
 .btn.google { width: 100%; color: #1f1f1f; background: #fff; border: 1px solid #747775; gap: 10px; font-weight: 500; letter-spacing: 0; }

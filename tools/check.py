@@ -1,0 +1,56 @@
+"""Checks a page against the Kinsppl design system. No opinions: every rule passes or fails.
+
+  python3 tools/check.py page.html [page2.html ...]        (needs: pip install playwright)
+
+Rules: text styles, text colours, button heights, contrast (WCAG AA 4.5:1), tap size, no sideways overflow, no missing pictures.
+Text on photos (.card) is checked for size only: its background is a picture."""
+import sys, json
+from playwright.sync_api import sync_playwright
+
+TEXT = {'700/40','700/28','600/22','600/18','600/16','500/16','400/16','400/15','500/14','600/13','400/13','600/15'}  # 600/15 = B1 Ring in the top bar
+COLOURS = {'0,13,51,1','0,13,51,0.65','255,255,255,1','11,79,43,1','107,71,0,1','192,38,45,1','143,29,34,1','31,31,31,1'}  # 31,31,31 = Google's own button
+HEIGHTS = {32, 40, 44, 48, 64}   # small, tab and choice, top bar, button; 64 = experience tile
+
+JS = r"""() => {
+  const out = {text:{}, colour:{}, height:{}, contrast:[], tap:[], overflow:[], picture:[]};
+  const rgba = c => { const m = c.match(/[\d.]+/g).map(Number); return [m[0],m[1],m[2],m[3] ?? 1]; };
+  const over = (a,b) => [0,1,2].map(i => a[i]*a[3] + b[i]*(1-a[3])).concat(1);
+  const photo = e => { if (e.closest('[data-photo]')) return true; for (let n=e; n; n=n.parentElement) if (getComputedStyle(n).backgroundImage.includes('url(')) return true; return false; };
+  const lum = c => { const f = c.slice(0,3).map(v => (v/=255) <= .03928 ? v/12.92 : ((v+.055)/1.055)**2.4); return .2126*f[0]+.7152*f[1]+.0722*f[2]; };
+  const back = e => { const st=[]; for (let n=e; n; n=n.parentElement) { const c = rgba(getComputedStyle(n).backgroundColor); if (c[3]) st.push(c); if (c[3]===1) break; } let b=[255,255,255,1]; for (const c of st.reverse()) b = over(c,b); return b; };
+  for (const e of document.querySelectorAll('body *')) {
+    if (e.closest('[data-skip]') || !e.getClientRects().length) continue;
+    const s = getComputedStyle(e), r = e.getBoundingClientRect(), own = [...e.childNodes].some(n => n.nodeType===3 && n.textContent.trim()) || (/INPUT|TEXTAREA/.test(e.tagName) && !/checkbox|radio/.test(e.type));
+    const off = e.closest(':disabled,.is-off,.is-pressed'), name = ((e.textContent || e.placeholder || String(e.className))+'').trim().slice(0,30);
+    if (own && s.visibility !== 'hidden' && r.width > 1) {
+      const k = s.fontWeight + '/' + parseFloat(s.fontSize); out.text[k] ??= name;
+      if (!e.closest('.card')) { const c = rgba(s.color); out.colour[c.join()] ??= name;
+        if (!off && !e.closest('.gl2,.btn.dark') && !photo(e)) { const b = back(e), f = over(c,b), x = lum(f), y = lum(b), q = (Math.max(x,y)+.05)/(Math.min(x,y)+.05); if (q < 4.5) out.contrast.push(name + ' ' + q.toFixed(2)); } }
+    }
+    if (e.matches('.btn,.profile-pill,.tabs button')) out.height[Math.round(e.offsetHeight)] ??= name;
+    if (e.matches('button,a[href],input,textarea') && !e.closest('p,label') && (r.width < 24 || r.height < 24)) out.tap.push(name);
+    if (r.right > innerWidth + 1 && !e.closest('.shelf,.slide,.card,.filters')) out.overflow.push(name);
+    if (e.tagName === 'IMG' && e.complete && !e.naturalWidth) out.picture.push(e.src.slice(-40));
+  }
+  return out;
+}"""
+
+def judge(o):
+    bad = []
+    bad += [f'text style {k} ("{v}")' for k, v in o['text'].items() if k not in TEXT]
+    bad += [f'text colour {k} ("{v}")' for k, v in o['colour'].items() if k not in COLOURS]
+    bad += [f'button height {k} ("{v}")' for k, v in o['height'].items() if int(k) not in HEIGHTS]
+    for k in ('contrast', 'tap', 'overflow', 'picture'): bad += [f'{k}: {v}' for v in dict.fromkeys(o[k])]
+    return bad
+
+if __name__ == '__main__':
+    fails = 0
+    with sync_playwright() as p:
+        b = p.chromium.launch(); g = b.new_page(viewport={'width': 390, 'height': 844})
+        for u in sys.argv[1:]:
+            import os
+            g.goto(u if '://' in u else 'file://' + os.path.abspath(u)); g.wait_for_timeout(1200)
+            bad = judge(g.evaluate(JS)); fails += len(bad)
+            print('PASS' if not bad else 'FAIL', u); [print('   ', x) for x in bad]
+        b.close()
+    sys.exit(1 if fails else 0)

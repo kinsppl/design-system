@@ -2,9 +2,9 @@
 
 This repo is the only source for Kinsppl parts. Read it before writing any Kinsppl screen.
 
-1. Use only parts marked approved in `parts.json`. Copy them as they are.
+1. Use only parts listed in `parts.json`. Copy them as they are.
 2. Use only values from `css/tokens.css`. Never write a new colour, size or shadow in a screen.
-3. One job, one part. If a screen needs a part that isn't here, stop and ask Jaywhy.
+3. One job, one part. If a screen needs a part that isn't here, do not invent one in the screen. Decide with rule 19, add it here, then use it.
 4. Do not copy styles from older Kinsppl code. It is not consistent.
 5. A part changes here first, after Jaywhy says yes. Then the screens follow.
 
@@ -20,5 +20,9 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 15. Never lead a guest to an empty page: a choice with no results is off, and the main button says how many results it shows.
 16. Sign up and sign in are one form over the page the guest is on: S1 Sheet on phones, S2 Modal on wide screens. After it, bring the guest back to exactly where they were.
 17. Signed in, the top right is always N5 Profile Pill (photo circle and down arrow), never initials. The shape of a profile photo says who it is. Finder: circle, no seal. Kinsperson: tile with the seal. Never swap them.
+
+18. Text on a page uses only the five `--p-` styles. Gaps are 4, 8, 12, 16 or 24.
+19. Two versions of one part (Jaywhy's and the designer's): what Jaywhy approved wins. Only the designer has it: keep hers, in this style. Neither: the simplest one for the guest.
+20. A screen is right only when `python3 tools/check.py page.html` says PASS. Fix every FAIL before showing it.
 
 `old/` is history. Never use it.

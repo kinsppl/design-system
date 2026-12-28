@@ -1,0 +1,60 @@
+/* Parts for whole pages: the designer's booking parts, in the Kinsppl style. Text uses only the --p- styles, gaps are 4, 8, 12, 16 or 24. */
+
+/* N4 Tabs */
+.tabs { display: flex; padding: 4px; border-radius: var(--round); background: var(--page); box-shadow: inset 4px 4px 10px rgb(0 0 0/.1), inset -4px -4px 10px rgb(255 255 255/.95), 0 0 0 .5px rgb(0 0 0/.05); }
+.tabs button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; height: 40px; border: 0; border-radius: var(--round); background: none; color: var(--navy); font: var(--p-tag); letter-spacing: -.02em; }
+.tabs button[aria-pressed="true"] { background: var(--white); box-shadow: 0 2px 6px rgb(0 0 0/.08); } .tabs img { width: 18px; height: 18px; }
+
+/* N7 Page Bar: back on the left, title in the middle. Every page that is not a tab. */
+.bar { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; padding: 12px 16px; background: linear-gradient(var(--page) 72%, transparent); }
+.bar h1 { margin: 0; text-align: center; font: var(--p-name); letter-spacing: -.02em; }
+
+/* N8 Dock: the main action, always last, at the bottom. Nothing goes under it. */
+.dock { position: sticky; bottom: 0; z-index: 20; display: flex; gap: 12px; align-items: center; padding: 12px 16px max(24px, env(safe-area-inset-bottom)); background: var(--page); }
+.dock::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 24px; background: linear-gradient(to top, var(--page), transparent); pointer-events: none; }
+.dock .btn.primary:not(.round) { flex: 1; } .dock .cost { font: var(--p-help); color: var(--quiet); } .dock .cost b { display: block; font: var(--p-heading); color: var(--navy); letter-spacing: -.02em; } .dock .cost small { font: var(--p-tag); }
+
+/* Page and text */
+.page { padding: 0 16px 24px; color: var(--navy); } .page h2, h2.h { margin: 24px 0 12px; font: var(--p-heading); letter-spacing: -.02em; color: var(--navy); }
+h3.k { margin: 0 0 8px; font: var(--p-name); letter-spacing: -.02em; } p.b, .sheet p.b { margin: 0; font: var(--p-body); color: var(--navy); text-align: left; } p.q, .sheet p.q { margin: 8px 0 0; font: var(--p-help); color: var(--quiet); }
+.head { display: flex; align-items: center; justify-content: space-between; }
+.shelf { display: flex; gap: 12px; margin: 0 -16px; padding: 0 16px 12px; overflow-x: auto; scrollbar-width: none; } .shelf > * { flex: none; }
+
+/* K0 Panel: a white block. No outline. */
+.panel { padding: 16px; border-radius: 24px; background: var(--white); color: var(--navy); box-shadow: 0 1px 4px rgb(0 0 0/.04); } .panel + .panel, .panel + .rows, .rows + .panel { margin-top: 12px; }
+
+/* K1 Booking: who, what, when, where, how much. The same block on every booking screen. */
+.booking { display: flex; gap: 12px; align-items: center; text-align: left; } .booking .host { flex: none; box-shadow: none; }
+.booking b { display: block; font: var(--p-name); letter-spacing: -.02em; } .booking .n { display: block; font: var(--p-help); color: var(--quiet); }
+.booking .t { text-box: normal; }   /* two lines: the one-line trim is off */
+.facts { margin: 12px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); list-style: none; display: grid; gap: 8px; } .facts.bare { margin: 0; padding: 0; border: 0; }
+.facts li { display: flex; gap: 8px; align-items: center; font: var(--p-body); } .facts svg { width: 18px; height: 18px; flex: none; color: var(--quiet); }
+.facts li.sum { justify-content: space-between; } .facts li.total { font: var(--p-name); }
+
+/* T1 Status Tag: green = agreed, yellow = someone must answer, grey = over, red = no. The word always says it too. */
+.tag { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: var(--round); background: var(--fill); font: var(--p-tag); }
+.tag.good { background: var(--good-bg); color: var(--good); } .tag.wait { background: var(--wait-bg); color: var(--wait); } .tag.bad { background: var(--bad-bg); color: #8f1d22; }
+
+/* B8 Danger: the secondary button or a row, with a red word. B9 SOS: the only filled red, only while you are together. */
+.btn.secondary.danger, .row.danger { color: var(--bad); } .btn.sos { color: var(--white); background: var(--bad); }
+
+/* F3 Field with a label */
+.lab { display: block; margin: 0 0 16px; font: var(--p-name); letter-spacing: -.02em; } .lab input, .lab textarea { box-sizing: border-box; display: block; width: 100%; height: 48px; margin-top: 8px; padding: 0 16px; border: 0; border-radius: 24px; background: var(--fill); color: var(--navy); font: 500 16px/20px var(--font); outline: 0; resize: none; }
+.lab textarea { height: 120px; padding: 12px 16px; line-height: 22px; } .lab small { display: block; margin-top: 8px; font: var(--p-help); color: var(--quiet); } .sheet .lab input { background: var(--white); }
+.two { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px; }
+.check { display: flex; gap: 12px; font: var(--p-body); } .check input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--navy); }
+/* F4 Steps */
+.steps { display: grid; grid-auto-flow: column; gap: 8px; margin: 4px 0 16px; } .steps i { height: 4px; border-radius: 2px; background: var(--line); } .steps i.on { background: var(--navy); }
+
+/* H1 Heart Rating */
+.hearts { display: flex; justify-content: center; gap: 4px; } .hearts button { width: 48px; height: 48px; padding: 0; border: 0; background: none; color: rgb(0 13 51/.2); } .hearts button.on { color: var(--navy); } .hearts button svg { width: 36px; height: 36px; }
+
+/* M2 Message: mine is navy, theirs is white */
+.talk { display: flex; flex-direction: column; gap: 8px; } .msg { max-width: 78%; padding: 12px 16px; border-radius: 24px; background: var(--white); font: var(--p-body); align-self: flex-start; } .msg.me { align-self: flex-end; background: var(--navy); color: var(--white); }
+.talk p { align-self: center; margin: 8px 0; max-width: 290px; text-align: center; font: var(--p-help); color: var(--quiet); }
+.write { flex: 1; min-width: 0; box-sizing: border-box; height: 48px; padding: 0 16px; border: 0; border-radius: var(--round); background: var(--white); color: var(--navy); font: 500 16px/20px var(--font); outline: 0; }
+
+/* P1 PIN and P2 Timer: the biggest number style, so they read at arm's length */
+.pin { display: flex; justify-content: center; gap: 8px; } .pin i { display: grid; place-items: center; width: 56px; height: 64px; border-radius: 16px; background: var(--fill); font: var(--t-price); }
+.clock { text-align: center; font: var(--t-price); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.center { text-align: center; } .center h2 { margin: 8px 0 4px; }

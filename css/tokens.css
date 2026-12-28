@@ -11,6 +11,17 @@
   --t-title: 700 28px/32px var(--font);   /* experience title, Kinsperson name */
   --t-small: 500 14px/20px var(--font);   /* everything else: pills, one-liner, "Starting price" */
   --t-unit: 600 18px/24px var(--font);    /* only CAD, inside the price */
+  /* Text on a page has five styles. Use only these. Numbers that matter most (price, timer, PIN) use --t-price. */
+  --p-heading: 600 22px/28px var(--font);   /* section heading, sheet title */
+  --p-name: 600 16px/22px var(--font);      /* page title in the bar, names, labels, rows */
+  --p-body: 400 15px/22px var(--font);      /* reading text, messages */
+  --p-help: 400 13px/18px var(--font);      /* small helper text, always --quiet */
+  --p-tag: 600 13px/18px var(--font);       /* status tags, tabs */
+  /* Status colours: only for T1 Status Tag, errors and danger. */
+  --good: #0b4f2b; --good-bg: #d9f2e3; --wait: #6b4700; --wait-bg: #fbefd2; --bad: #c0262d; --bad-bg: #fbe1e1;
+  --fill: rgb(0 13 51 / 0.06);   /* fields, PIN boxes, empty photos */
+  --line: rgb(0 13 51 / 0.12);
+  /* Gaps: 4, 8, 12, 16, 24. Nothing between. */
   --round: 999px;
   --gutter: 16px;
   --press: scale(0.95);
