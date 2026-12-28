@@ -47,9 +47,11 @@
 .card.person > .back { max-width: none; inset: -40px auto auto -40px; width: 800%; height: 700%; object-fit: fill; filter: blur(16px); }   /* stretched, so only the plain corner of the photo shows */
 .card.person > .photo { top: 17%; height: 83%; object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
 .card.person::before { background: linear-gradient(180deg, rgb(0 0 0/.6), rgb(0 0 0/.42) 28%, transparent 46%), linear-gradient(0deg, rgb(0 0 0/.82), rgb(0 0 0/.5) 26%, transparent 46%); }
-.card.person .about { margin: -6px 0 0; font: var(--t-small); letter-spacing: -.16px; text-shadow: 0 1px 6px rgb(0 0 0/.5); }
+/* One-liner: always 4 px under the name. 36 characters at most. Beside the heart it wraps to a second line; below the heart it has the full width. */
+.card.person .about { margin: -6px 0 0; font: var(--t-small); letter-spacing: -.16px; text-shadow: 0 1px 6px rgb(0 0 0/.5); text-wrap: pretty; }
+.card.person h3:not(:has(.slide)) + .save + .about { max-width: 200px; }
 .card.person .pill-row { margin-top: auto; }
-.card.person h3 { min-height: 42px; }   /* a 1-line name still keeps the one-liner below the heart */
+.card.person h3 { min-height: 0; }
 /* C7 Seal in the pill row: always first, on its own. No glass, no word. Same height as the pills. */
 .pill-row .verified { flex: none; width: 34px; height: 34px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 3px rgb(0 0 0/.45)); }
 .pill-row .verified img { display: block; width: 100%; height: 100%; }
