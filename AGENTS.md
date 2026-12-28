@@ -18,6 +18,7 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 13. C8 always shows the experiences that person offers (C9). Never remove them: they tell a guest what they can do with this person.
 14. Every label in a button, pill or row sits in `<span class="t">`, so it is truly centred.
 15. Never lead a guest to an empty page: a choice with no results is off, and the main button says how many results it shows.
-16. Sign up and sign in are one S2 Modal over the page the guest is on, never a Kinsmusic sheet. After it, bring the guest back to exactly where they were.
+16. Sign up and sign in are one form over the page the guest is on: S1 Sheet on phones, S2 Modal on wide screens. After it, bring the guest back to exactly where they were.
+17. The shape of a profile photo says who it is. Finder: circle, no seal. Kinsperson: tile with the seal. Never swap them.
 
 `old/` is history. Never use it.

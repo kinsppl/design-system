@@ -53,7 +53,7 @@
       "name": "Modal",
       "css_class": "modal",
       "tap": "X, tap outside, Escape",
-      "rule": "A white card in the middle, for sign up",
+      "rule": "Wide screens only: S1 becomes a white card in the middle",
       "status": "waiting for approval"
     },
     {
@@ -62,6 +62,14 @@
       "css_class": "field",
       "tap": "typed in",
       "rule": "Same height as a button. Wrong = red line and the reason in words",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "C10",
+      "name": "Finder Photo",
+      "css_class": "finder",
+      "tap": "a link to the account",
+      "rule": "Always a circle, no seal. No photo = initials. Kinspeople are always the C6 tile with the seal",
       "status": "waiting for approval"
     },
     {
