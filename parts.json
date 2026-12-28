@@ -49,6 +49,14 @@
       "status": "approved"
     },
     {
+      "code": "B7",
+      "name": "Google Button",
+      "css_class": "btn google tap",
+      "tap": "always a button",
+      "rule": "Sign in only. Keep the look Google requires",
+      "status": "waiting for approval"
+    },
+    {
       "code": "C1",
       "name": "Experience Card",
       "css_class": "card",
