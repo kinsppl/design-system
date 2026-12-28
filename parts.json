@@ -94,7 +94,7 @@
       "css_class": "sheet",
       "tap": "grabber, X, tap outside, Escape",
       "rule": "Slides up from the bottom. Title and X at the top, main button last",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "B3",
@@ -102,7 +102,7 @@
       "css_class": "btn secondary round tap",
       "tap": "always a button",
       "rule": "X and back on a sheet",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "F1",
@@ -110,7 +110,7 @@
       "css_class": "btn secondary small tap",
       "tap": "opens the filter sheet",
       "rule": "After a choice only the text changes, no highlight",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "F2",
@@ -118,7 +118,7 @@
       "css_class": "btn secondary choice tap",
       "tap": "always a button",
       "rule": "One per group, tap again to take it off. Chosen = navy, aria-pressed. Shows how many results it gives. Zero = off",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "L1",
@@ -126,7 +126,7 @@
       "css_class": "row tap",
       "tap": "can be a button or not",
       "rule": "A white line in a list: text left, value right",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "C3",
