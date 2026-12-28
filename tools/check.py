@@ -24,12 +24,12 @@ JS = r"""() => {
     const off = e.closest(':disabled,.is-off,.is-pressed'), name = ((e.textContent || e.placeholder || String(e.className))+'').trim().slice(0,30);
     if (own && s.visibility !== 'hidden' && r.width > 1) {
       const k = s.fontWeight + '/' + parseFloat(s.fontSize); out.text[k] ??= name;
-      if (!e.closest('.card')) { const c = rgba(s.color); out.colour[c.join()] ??= name;
-        if (!off && !e.closest('.gl2,.btn.dark') && !photo(e)) { const b = back(e), f = over(c,b), x = lum(f), y = lum(b), q = (Math.max(x,y)+.05)/(Math.min(x,y)+.05); if (q < 4.5) out.contrast.push(name + ' ' + q.toFixed(2)); } }
+      if (!e.closest('.card,.k-card')) { const c = rgba(s.color); out.colour[c.join()] ??= name;
+        if (!off && !e.closest('.gl2,.btn.dark,.k-gl2,.k-btn.k-dark') && !photo(e)) { const b = back(e), f = over(c,b), x = lum(f), y = lum(b), q = (Math.max(x,y)+.05)/(Math.min(x,y)+.05); if (q < 4.5) out.contrast.push(name + ' ' + q.toFixed(2)); } }
     }
-    if (e.matches('.btn,.profile-pill,.tabs button')) out.height[Math.round(e.offsetHeight)] ??= name;
+    if (e.matches('.btn,.profile-pill,.tabs button,.k-btn,.k-profile-pill,.k-tabs button')) out.height[Math.round(e.offsetHeight)] ??= name;
     if (e.matches('button,a[href],input,textarea') && !e.closest('p,label') && (r.width < 24 || r.height < 24)) out.tap.push(name);
-    if (r.right > innerWidth + 1 && !e.closest('.shelf,.slide,.card,.filters')) out.overflow.push(name);
+    if (r.right > innerWidth + 1 && !e.closest('.shelf,.slide,.card,.filters,.k-shelf,.k-slide,.k-card,.k-filters')) out.overflow.push(name);
     if (e.tagName === 'IMG' && e.complete && !e.naturalWidth) out.picture.push(e.src.slice(-40));
   }
   return out;
