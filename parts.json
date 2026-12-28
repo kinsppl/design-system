@@ -257,11 +257,19 @@
       "status": "combined by rule: use it"
     },
     {
-      "code": "B9",
-      "name": "SOS",
-      "css_class": "btn sos",
+      "code": "P3",
+      "name": "Photo Tiles",
+      "css_class": "photos",
+      "tap": "the add tile and the x are buttons",
+      "rule": "Adding photos to a profile. The first is the main photo",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "F5",
+      "name": "Add Your Own",
+      "css_class": "btn secondary own",
       "tap": "always a button",
-      "rule": "Only while two people are together",
+      "rule": "The last button in a list of choices",
       "status": "combined by rule: use it"
     },
     {

@@ -40,8 +40,8 @@ h3.k { margin: 0 0 8px; font: var(--p-name); letter-spacing: -.02em; } p.b, .she
 .tag { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: var(--round); background: var(--fill); font: var(--p-tag); }
 .tag.good { background: var(--good-bg); color: var(--good); } .tag.wait { background: var(--wait-bg); color: var(--wait); } .tag.bad { background: var(--bad-bg); color: #8f1d22; }
 
-/* B8 Danger: the secondary button or a row, with a red word. B9 SOS: the only filled red, only while you are together. */
-.btn.secondary.danger, .row.danger { color: var(--bad); } .btn.sos { color: var(--white); background: var(--bad); }
+/* B8 Danger: the secondary button or a row, with a red word. */
+.btn.secondary.danger, .row.danger { color: var(--bad); }
 
 /* F3 Field with a label */
 .lab { display: block; margin: 0 0 16px; font: var(--p-name); letter-spacing: -.02em; } .lab input, .lab textarea { box-sizing: border-box; display: block; width: 100%; height: 48px; margin-top: 8px; padding: 0 16px; border: 0; border-radius: 24px; background: var(--fill); color: var(--navy); font: 500 16px/20px var(--font); outline: 0; resize: none; }
@@ -63,3 +63,11 @@ h3.k { margin: 0 0 8px; font: var(--p-name); letter-spacing: -.02em; } p.b, .she
 .pin { display: flex; justify-content: center; gap: 8px; } .pin i { display: grid; place-items: center; width: 56px; height: 64px; border-radius: 16px; background: var(--fill); font: var(--t-price); }
 .clock { text-align: center; font: var(--t-price); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .center { text-align: center; } .center h2 { margin: 8px 0 4px; }
+
+/* P3 Photo Tiles: 3 in a row, 4:5. The first is the main photo. The last tile adds one. */
+.photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .photos > * { position: relative; aspect-ratio: 4/5; border-radius: 16px; overflow: hidden; } .photos img { width: 100%; height: 100%; object-fit: cover; }
+.photos .circle { position: absolute; top: 4px; right: 4px; width: 32px; height: 32px; } .photos .circle svg { width: 16px; height: 16px; } .photos .pill { position: absolute; left: 6px; bottom: 6px; }
+.photos .add { display: grid; place-content: center; justify-items: center; background: var(--fill); cursor: pointer; font: var(--p-tag); } .photos .add b { font: var(--p-heading); } .photos .add:focus-within { outline: 2px solid var(--navy); }
+
+/* F5 Add Your Own: the last button in a list of choices */
+.btn.own { height: 40px; padding: 0 14px; font: 600 15px/1 var(--font); }
