@@ -28,15 +28,17 @@
 .host img:first-child { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
 .host .seal { position: absolute; right: 4px; bottom: 4px; width: 24px; height: 24px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 2px rgb(0 0 0/.4)); }
 
-/* C8 Kinsperson Card: same size, outline and glass as C1 */
-.card.person::before { background: linear-gradient(0deg, rgb(0 0 0/.86), rgb(0 0 0/.62) 42%, transparent 78%); }
-.card.person > img { object-position: 50% 0; }
-.card.person .low { margin-top: auto; display: flex; flex-direction: column; }
-.card.person h3 { width: auto; display: flex; align-items: center; gap: 6px; }
-.card.person h3 img { width: 24px; height: 24px; }
-.card.person .about { margin: 0 0 10px; font: 500 14px/20px var(--font); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* C8 Kinsperson Card: same order as C1. Name, one-liner and pills at the top, C9 tiles at the bottom.
+   The photo sits lower so the text never covers the face. The same photo, blurred, fills the space above it. */
+.card.person > .back { max-width: none; inset: -40px auto auto -40px; width: 800%; height: 700%; object-fit: fill; filter: blur(16px); }   /* stretched, so only the plain corner of the photo shows */
+.card.person > .photo { top: 25%; object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
+.card.person::before { background: linear-gradient(180deg, rgb(0 0 0/.62), rgb(0 0 0/.5) 34%, transparent 58%), linear-gradient(0deg, rgb(0 0 0/.55), transparent 30%); }
+.card.person h3 { width: calc(100% - 44px); text-wrap: balance; }
+.card.person h3 img { display: inline; width: 24px; height: 24px; margin-left: 5px; vertical-align: -2px; }
+.card.person h3 span { white-space: nowrap; }   /* keeps the seal beside the last word */
+.card.person .about { margin: 0; font: 500 14px/20px var(--font); text-shadow: 0 1px 4px rgb(0 0 0/.5); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* C9 Activity Tile: a small picture of something this person does. Opens that experience. */
-.does { display: flex; gap: 8px; margin-top: 12px; }
-.does a { width: 56px; height: 56px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
+.does { display: flex; gap: 10px; margin: auto 0 2px 2px; }
+.does a { width: 48px; height: 48px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
 .does img { display: block; width: 100%; height: 100%; object-fit: cover; }
