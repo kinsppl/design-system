@@ -11,7 +11,7 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 6. Text is navy (`--navy`), or white on photos and dark buttons. Never black or grey. Softer helper text is `--quiet`.
 7. GL1 Nav Glass is always a button. GL2 Photo Glass can be a button or not.
 8. On a photo, use only GL2. A pill that can be tapped is a `<button>` with class `tap` and the down arrow at the end, and it opens something.
-9. If text or pills can be too long, use M1 Slide. It moves by itself, by finger and by mouse drag. Never cut text with "…" and never write a new animation for it.
+9. Two-line titles and names use M3 Rise (`data-lines="2"`): a third line moves up, never sideways. One-line text and pill rows that are too long use M1 Slide. It moves by itself, by finger and by mouse drag. Never cut text with "…" and never write a new animation for it.
 10. On a photo card, use only the `--t-` type sizes in `css/tokens.css`.
 11. C1 and C8 share one frame: outline, size, fade, heart, title, text styles. Change it once, in `.card`.
 12. Never put text or glass over a face. On C8 the name and one-liner are at the top, the pills and experiences at the bottom.
