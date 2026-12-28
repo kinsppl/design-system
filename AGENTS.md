@@ -1,0 +1,24 @@
+# Kinsppl parts: rules for AI
+
+This repo is the only source for Kinsppl parts. Read it before writing any Kinsppl screen.
+
+1. Use only parts marked approved in `parts.json`. Copy them as they are.
+2. Use only values from `css/tokens.css`. Never write a new colour, size or shadow in a screen.
+3. One job, one part. If a screen needs a part that isn't here, stop and ask Jaywhy.
+4. Do not copy styles from older Kinsppl code. It is not consistent.
+5. A part changes here first, after Jaywhy says yes. Then the screens follow.
+
+6. Text is navy (`--navy`), or white on photos and dark buttons. Never black or grey. Softer helper text is `--quiet`.
+7. GL1 Nav Glass is always a button. GL2 Photo Glass can be a button or not.
+8. On a photo, use only GL2. A pill that can be tapped is a `<button>` with class `tap` and the down arrow at the end, and it opens something.
+9. If text or pills can be too long, use M1 Slide. It moves by itself, by finger and by mouse drag. Never cut text with "…" and never write a new animation for it.
+10. On a photo card, use only the `--t-` type sizes in `css/tokens.css`.
+11. C1 and C8 share one frame: outline, size, fade, heart, title, text styles. Change it once, in `.card`.
+12. Never put text or glass over a face. On C8 the name and one-liner are at the top, the pills and experiences at the bottom.
+13. C8 always shows the experiences that person offers (C9). Never remove them: they tell a guest what they can do with this person.
+14. Every label in a button, pill or row sits in `<span class="t">`, so it is truly centred.
+15. Never lead a guest to an empty page: a choice with no results is off, and the main button says how many results it shows.
+16. Sign up and sign in are one form over the page the guest is on: S1 Sheet on phones, S2 Modal on wide screens. After it, bring the guest back to exactly where they were.
+17. Signed in, the top right is always N5 Profile Pill (photo circle and down arrow), never initials. The shape of a profile photo says who it is. Finder: circle, no seal. Kinsperson: tile with the seal. Never swap them.
+
+`old/` is history. Never use it.

@@ -1,0 +1,202 @@
+{
+  "parts": [
+    {
+      "code": "GL1",
+      "name": "Nav Glass",
+      "css_class": "gl1",
+      "tap": "always a button",
+      "rule": "Top nav only",
+      "status": "approved"
+    },
+    {
+      "code": "GL2",
+      "name": "Photo Glass",
+      "css_class": "gl2",
+      "tap": "can be a button or not",
+      "rule": "Everything on a photo",
+      "status": "approved"
+    },
+    {
+      "code": "B4",
+      "name": "Primary",
+      "css_class": "btn primary tap",
+      "tap": "always a button",
+      "rule": "The main action",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "B1",
+      "name": "Ring",
+      "css_class": "btn ring tap",
+      "tap": "always a button",
+      "rule": "The one special action on a screen. Needs js/ring.js",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "B2",
+      "name": "Secondary",
+      "css_class": "btn secondary tap",
+      "tap": "always a button",
+      "rule": "Every other action. Add small for the small size",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "B6",
+      "name": "Dark Glass",
+      "css_class": "btn dark tap",
+      "tap": "always a button",
+      "rule": "The secondary button on a coloured card",
+      "status": "approved"
+    },
+    {
+      "code": "S2",
+      "name": "Modal",
+      "css_class": "modal",
+      "tap": "X, tap outside, Escape",
+      "rule": "Wide screens only: S1 becomes a white card in the middle",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "F3",
+      "name": "Field",
+      "css_class": "field",
+      "tap": "typed in",
+      "rule": "Same height as a button. Wrong = red line and the reason in words",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "C10",
+      "name": "Finder Photo",
+      "css_class": "finder",
+      "tap": "a link to the account",
+      "rule": "Always a circle, no seal. No photo = the person icon. Kinspeople are always the C6 tile with the seal",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "N5",
+      "name": "Profile Pill",
+      "css_class": "profile-pill gl1 tap",
+      "tap": "opens N6",
+      "rule": "Top right when signed in. Twin of the logo pill. From the designer",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "N6",
+      "name": "Menu",
+      "css_class": "menu",
+      "tap": "each line is a link",
+      "rule": "Profile, Home, Saved, Messages, Bookings. From the designer",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "B7",
+      "name": "Google Button",
+      "css_class": "btn google tap",
+      "tap": "always a button",
+      "rule": "Sign in only. Keep the look Google requires",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "C1",
+      "name": "Experience Card",
+      "css_class": "card",
+      "tap": "a link to the experience",
+      "rule": "Uses GL2 only",
+      "status": "approved"
+    },
+    {
+      "code": "M1",
+      "name": "Slide",
+      "css_class": "slide",
+      "tap": "can be moved by finger or mouse",
+      "rule": "Anything too long for its line: name, title, one-liner, pill row, experience tiles. Needs js/slide.js. Text that fits never moves; lines in one card take turns",
+      "status": "approved"
+    },
+    {
+      "code": "C2",
+      "name": "Card Title",
+      "css_class": "h3 in card",
+      "tap": "no",
+      "rule": "28 px. Experience title: up to 2 lines (data-lines=2). Kinsperson name: the same, 1 line when it fits, 2 when it is long. Then M1",
+      "status": "approved"
+    },
+    {
+      "code": "C8",
+      "name": "Kinsperson Card",
+      "css_class": "card person",
+      "tap": "a link to the profile",
+      "rule": "Same frame as C1 but 2:3, because the middle belongs to the face: nothing goes over it. Top, who: name, and one-liner always 4 px under it (always 1 line, slides when too long). Bottom, trust: the seal alone, always first, no glass and no word; then pills. One row, slides together (rating, languages). Then what: C9",
+      "status": "approved"
+    },
+    {
+      "code": "C9",
+      "name": "Experience Tile",
+      "css_class": "does",
+      "tap": "a link to the experience",
+      "rule": "What this person offers. Same tile as C6: C1 shows who, C8 shows what. Always on C8. More than 3: the row slides",
+      "status": "approved"
+    },
+    {
+      "code": "S1",
+      "name": "Sheet",
+      "css_class": "sheet",
+      "tap": "grabber, X, tap outside, Escape",
+      "rule": "Slides up from the bottom. Title and X at the top, main button last",
+      "status": "approved"
+    },
+    {
+      "code": "B3",
+      "name": "Round Button",
+      "css_class": "btn secondary round tap",
+      "tap": "always a button",
+      "rule": "X and back on a sheet",
+      "status": "approved"
+    },
+    {
+      "code": "F1",
+      "name": "Filter Pill",
+      "css_class": "btn secondary small tap",
+      "tap": "opens the filter sheet",
+      "rule": "After a choice only the text changes, no highlight",
+      "status": "approved"
+    },
+    {
+      "code": "F2",
+      "name": "Choice",
+      "css_class": "btn secondary choice tap",
+      "tap": "always a button",
+      "rule": "One per group, tap again to take it off. Chosen = navy, aria-pressed. Shows how many results it gives. Zero = off",
+      "status": "approved"
+    },
+    {
+      "code": "L1",
+      "name": "Row",
+      "css_class": "row tap",
+      "tap": "can be a button or not",
+      "rule": "A white line in a list: text left, value right",
+      "status": "approved"
+    },
+    {
+      "code": "C3",
+      "name": "Save Heart",
+      "css_class": "circle gl2 tap save",
+      "tap": "always a button",
+      "rule": "aria-pressed true = saved = filled heart",
+      "status": "approved"
+    },
+    {
+      "code": "C4",
+      "name": "Pill",
+      "css_class": "pill gl2",
+      "tap": "can be a button or not",
+      "rule": "If it can be tapped: <button>, class tap, and the down arrow at the end",
+      "status": "approved"
+    }
+  ],
+  "states": {
+    "pressed": "95% size, 70% strength",
+    "keyboard": "outline, only with a keyboard",
+    "off": "45% strength",
+    "saved": "filled heart"
+  }
+}
