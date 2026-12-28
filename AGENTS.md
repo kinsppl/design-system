@@ -24,5 +24,7 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 18. Text on a page uses only the five `--p-` styles. Gaps are 4, 8, 12, 16 or 24.
 19. Two versions of one part (Jaywhy's and the designer's): what Jaywhy approved wins. Only the designer has it: keep hers, in this style. Neither: the simplest one for the guest.
 20. A screen is right only when `python3 tools/check.py page.html` says PASS. Fix every FAIL before showing it.
+21. Pictures come from `assets/images/`. I1 Place Drawing only when the experience is at that kind of place. Otherwise I2 Light Art. I3 People Photo only in mock-ups, never on the live site: a guest would think those people are the Kinsperson.
+22. A light picture needs `drawn` on the card, so white words stay readable.
 
 `old/` is history. Never use it.

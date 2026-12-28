@@ -65,3 +65,6 @@
 .does.slide { display: flex; -webkit-mask: none; mask: none; }
 .does a { flex: none; width: 64px; height: 64px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
 .does img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* I1 Place Drawing and light pictures: a deeper navy shade behind the words, so white text stays readable */
+.card.drawn::before { background: linear-gradient(180deg, rgb(0 13 51/.66), rgb(0 13 51/.58) 34%, transparent 52%), linear-gradient(0deg, rgb(0 13 51/.84), rgb(0 13 51/.6) 20%, transparent 36%); }

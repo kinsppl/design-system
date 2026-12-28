@@ -105,6 +105,33 @@
       "status": "approved"
     },
     {
+      "code": "I1",
+      "name": "Place Drawing",
+      "css_class": "card drawn",
+      "tap": "no",
+      "rule": "Use it when the experience happens at that kind of place. It must match the real place.",
+      "status": "combined by rule: use it",
+      "files": "assets/images/place-*.jpg"
+    },
+    {
+      "code": "I2",
+      "name": "Light Art",
+      "css_class": "card (card drawn when the picture is light)",
+      "tap": "no",
+      "rule": "Use it when no drawing matches the place.",
+      "status": "combined by rule: use it",
+      "files": "assets/images/light-*.jpg"
+    },
+    {
+      "code": "I3",
+      "name": "People Photo",
+      "css_class": "card drawn",
+      "tap": "no",
+      "rule": "Only for mock-ups. A guest would think these people are the Kinsperson.",
+      "status": "combined by rule: use it",
+      "files": "assets/images/photo-*.jpg"
+    },
+    {
       "code": "M1",
       "name": "Slide",
       "css_class": "slide",
