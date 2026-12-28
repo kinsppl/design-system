@@ -12,14 +12,16 @@
 /* B3 Round Button: X and back, the secondary look, 40 px */
 .btn.round { width: 40px; height: 40px; padding: 0; } .btn.round svg { width: 20px; height: 20px; }
 
-/* F1 Filter Pill: a small secondary button with the down arrow. With a choice made it turns navy and shows the choice. */
+/* F1 Filter Pill: a small secondary button with the down arrow. After a choice, only its text changes (Distance -> Within 2 km). It is never highlighted. */
 .filters { display: flex; gap: 8px; margin: 0 -16px; padding: 0 16px 4px; overflow-x: auto; scrollbar-width: none; } .filters::-webkit-scrollbar { display: none; }
 .filters > * { flex: none; }
-.btn.secondary.on { color: var(--white); background: var(--navy); box-shadow: none; } .btn.secondary.on::after { display: none; }
+/* chosen */
+.btn.choice[aria-pressed="true"] { color: var(--white); background: var(--navy); box-shadow: none; } .btn.choice[aria-pressed="true"]::after { display: none; }
 
-/* F2 Choice: one option in a sheet, with how many results it gives. Chosen = navy. No results = off, it can't be tapped. */
+/* F2 Choice: one option in a sheet, with how many results it gives. One choice per group; tap it again to take it off. Chosen = navy (aria-pressed). No results = off, it can't be tapped.
+   No circles: every group works the same way, so there is nothing to tell apart. */
 .choices { display: flex; flex-wrap: wrap; gap: 8px; }
-.btn.choice { height: 40px; padding: 0 14px; font-size: 15px; gap: 6px; } .btn.choice small { font: 500 13px/1 var(--font); opacity: .65; position: relative; top: 1px; }
+.btn.choice { height: 40px; padding: 0 14px; font-size: 15px; gap: 6px; } .btn.choice small { font: 500 13px/1 var(--font); opacity: .65; }
 .btn.choice .heart, .btn.small .heart { width: 14px; height: 14px; margin: 0 -1px 0 0; }
 
 /* L1 Row: a white line in a list. Text on the left, value on the right. From Kinsmusic's Language sheet. */

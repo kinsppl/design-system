@@ -1,5 +1,7 @@
 /* Buttons. One size, four looks. Values are copied from Kinsmusic (kinsppl/music). */
 .btn { position: relative; isolation: isolate; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; margin: 0; padding: 0 24px; border: 0; border-radius: var(--round); font: 600 16px/1 var(--font); letter-spacing: -.02em; white-space: nowrap; text-decoration: none; color: var(--navy); }
+/* The label of every button, pill and row. Trims the empty space above and below the letters, so they are truly centred in any font. */
+.t { display: block; text-box: trim-both cap alphabetic; }
 .btn.small { height: 32px; padding: 0 14px; font-size: 13px; gap: 4px; }
 .btn.wide { width: 100%; }
 .btn svg { width: 20px; height: 20px; flex: none; }

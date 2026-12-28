@@ -109,7 +109,7 @@
       "name": "Filter Pill",
       "css_class": "btn secondary small tap",
       "tap": "opens the filter sheet",
-      "rule": "Navy with the choice written on it once chosen",
+      "rule": "After a choice only the text changes, no highlight",
       "status": "waiting for approval"
     },
     {
@@ -117,7 +117,7 @@
       "name": "Choice",
       "css_class": "btn secondary choice tap",
       "tap": "always a button",
-      "rule": "Shows how many results it gives. Zero results = off",
+      "rule": "One per group, tap again to take it off. Chosen = navy, aria-pressed. Shows how many results it gives. Zero = off",
       "status": "waiting for approval"
     },
     {

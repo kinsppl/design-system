@@ -16,6 +16,7 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 11. C1 and C8 share one frame: outline, size, fade, heart, title, text styles. Change it once, in `.card`.
 12. Never put text or glass over a face. On C8 the name and one-liner are at the top, the pills and experiences at the bottom.
 13. C8 always shows the experiences that person offers (C9). Never remove them: they tell a guest what they can do with this person.
-14. Never lead a guest to an empty page: a choice with no results is off, and the main button says how many results it shows.
+14. Every label in a button, pill or row sits in `<span class="t">`, so it is truly centred.
+15. Never lead a guest to an empty page: a choice with no results is off, and the main button says how many results it shows.
 
 `old/` is history. Never use it.
