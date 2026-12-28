@@ -13,6 +13,7 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 8. On a photo, use only GL2. A pill that can be tapped is a `<button>` with class `tap` and the down arrow at the end, and it opens something.
 9. If text or pills can be too long, use M1 Slide. Never cut text with "…" and never write a new animation for it.
 10. On a photo card, use only the `--t-` type sizes in `css/tokens.css`.
-11. C1 and C8 share one frame: outline, size, fade, heart, title, pills, bottom. Change it once, in `.card`.
+11. C1 and C8 share one frame: outline, size, fade, heart, title, text styles. Change it once, in `.card`.
+12. Never put text or glass over a face. On C8 the name is at the top, everything else at the bottom.
 
 `old/` is history. Never use it.
