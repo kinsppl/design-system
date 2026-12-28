@@ -16,6 +16,7 @@ JS = r"""() => {
   const rgba = c => { const m = c.match(/[\d.]+/g).map(Number); return [m[0],m[1],m[2],m[3] ?? 1]; };
   const over = (a,b) => [0,1,2].map(i => a[i]*a[3] + b[i]*(1-a[3])).concat(1);
   const photo = e => { if (e.closest('[data-photo]')) return true; for (let n=e; n; n=n.parentElement) if (getComputedStyle(n).backgroundImage.includes('url(')) return true; return false; };
+  const scrolls = e => { for (let n=e.parentElement; n && n!==document.body; n=n.parentElement) if (/auto|scroll/.test(getComputedStyle(n).overflowX)) return true; return false; };
   const lum = c => { const f = c.slice(0,3).map(v => (v/=255) <= .03928 ? v/12.92 : ((v+.055)/1.055)**2.4); return .2126*f[0]+.7152*f[1]+.0722*f[2]; };
   const back = e => { const st=[]; for (let n=e; n; n=n.parentElement) { const c = rgba(getComputedStyle(n).backgroundColor); if (c[3]) st.push(c); if (c[3]===1) break; } let b=[255,255,255,1]; for (const c of st.reverse()) b = over(c,b); return b; };
   for (const e of document.querySelectorAll('body *')) {
@@ -29,7 +30,7 @@ JS = r"""() => {
     }
     if (e.matches('.btn,.profile-pill,.tabs button,.k-btn,.k-profile-pill,.k-tabs button')) out.height[Math.round(e.offsetHeight)] ??= name;
     if (e.matches('button,a[href],input,textarea') && !e.closest('p,label') && (r.width < 24 || r.height < 24)) out.tap.push(name);
-    if (r.right > innerWidth + 1 && !e.closest('.shelf,.slide,.card,.filters,.k-shelf,.k-slide,.k-card,.k-filters')) out.overflow.push(name);
+    if (r.right > innerWidth + 1 && !e.closest('.card,.k-card') && !scrolls(e)) out.overflow.push(name);
     if (e.tagName === 'IMG' && e.complete && !e.naturalWidth) out.picture.push(e.src.slice(-40));
   }
   return out;
