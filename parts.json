@@ -69,7 +69,23 @@
       "name": "Finder Photo",
       "css_class": "finder",
       "tap": "a link to the account",
-      "rule": "Always a circle, no seal. No photo = initials. Kinspeople are always the C6 tile with the seal",
+      "rule": "Always a circle, no seal. No photo = the person icon. Kinspeople are always the C6 tile with the seal",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "N5",
+      "name": "Profile Pill",
+      "css_class": "profile-pill gl1 tap",
+      "tap": "opens N6",
+      "rule": "Top right when signed in. Twin of the logo pill. From the designer",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "N6",
+      "name": "Menu",
+      "css_class": "menu",
+      "tap": "each line is a link",
+      "rule": "Profile, Home, Saved, Messages, Bookings. From the designer",
       "status": "waiting for approval"
     },
     {
