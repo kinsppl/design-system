@@ -71,3 +71,6 @@ h3.k { margin: 0 0 8px; font: var(--p-name); letter-spacing: -.02em; } p.b, .she
 
 /* F5 Add Your Own: the last button in a list of choices */
 .btn.own { height: 40px; padding: 0 14px; font: 600 15px/1 var(--font); }
+
+/* Safari: keep a date in the middle left of its field, like the other fields */
+.lab input[type=date] { -webkit-appearance: none; appearance: none; display: flex; align-items: center; min-width: 0; text-align: left; } .lab input[type=date]::-webkit-date-and-time-value { text-align: left; margin: 0; } .lab input[type=date]::-webkit-datetime-edit { line-height: 48px; padding: 0; }
