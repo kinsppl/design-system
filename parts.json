@@ -62,7 +62,7 @@
       "css_class": "slide",
       "tap": "can be moved by finger or mouse",
       "rule": "Anything too long for its line: name, title, one-liner, pill row, experience tiles. Needs js/slide.js. Text that fits never moves; lines in one card take turns",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "C2",
@@ -70,7 +70,7 @@
       "css_class": "h3 in card",
       "tap": "no",
       "rule": "28 px. Experience title: up to 2 lines (data-lines=2). Kinsperson name: the same, 1 line when it fits, 2 when it is long. Then M1",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "C8",
@@ -78,7 +78,7 @@
       "css_class": "card person",
       "tap": "a link to the profile",
       "rule": "Same frame as C1 but 2:3, because the middle belongs to the face: nothing goes over it. Top, who: name, and one-liner always 4 px under it (always 1 line, slides when too long). Bottom, trust: the seal alone, always first, no glass and no word; then pills. One row, slides together (rating, languages). Then what: C9",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "C9",
@@ -86,7 +86,7 @@
       "css_class": "does",
       "tap": "a link to the experience",
       "rule": "What this person offers. Same tile as C6: C1 shows who, C8 shows what. Always on C8. More than 3: the row slides",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "C3",
