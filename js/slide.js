@@ -66,15 +66,17 @@
       await wait(moved ? AGAIN : 500);
     }
   }
+  // Safe to call again when a new screen is shown: it only prepares what is visible and new.
   function setup() {
-    document.querySelectorAll('[data-lines="2"]').forEach(split);
-    const cards = new Set();
+    document.querySelectorAll('[data-lines="2"]').forEach(h => { if (h.clientWidth && !h.dataset.text) split(h); });
     document.querySelectorAll('.slide').forEach(el => {
+      if (!el.clientWidth || el.ready) return; el.ready = true;
       edges(el); el.addEventListener('scroll', () => edges(el), { passive: true });
       hands(el);
-      cards.add(el.closest('.card') || el.parentElement);
+      const c = el.closest('.card') || el.parentElement;
+      if (!c.running) { c.running = true; run(c); }
     });
-    cards.forEach(run);
   }
+  window.kinsSlide = setup;
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(setup);
 })();
