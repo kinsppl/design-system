@@ -1,0 +1,13 @@
+/* Kinsppl tokens. The only place a colour, size or font is written down. */
+:root {
+  --navy: #000d33;
+  --nav-ink: #1a3152;
+  --white: #ffffff;
+  --page: #f2f2f7;
+  --muted: #666666;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, system-ui, sans-serif;
+  --round: 999px;
+  --gutter: 16px;
+  --press: scale(0.95);
+  --off: 0.45;
+}

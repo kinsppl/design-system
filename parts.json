@@ -1,0 +1,82 @@
+{
+  "parts": [
+    {
+      "code": "GL1",
+      "name": "Nav Glass",
+      "css_class": "gl1",
+      "tap": "always a button",
+      "rule": "Top nav only",
+      "status": "approved"
+    },
+    {
+      "code": "GL2",
+      "name": "Photo Glass",
+      "css_class": "gl2",
+      "tap": "can be a button or not",
+      "rule": "Everything on a photo",
+      "status": "approved"
+    },
+    {
+      "code": "B4",
+      "name": "Primary",
+      "css_class": "btn primary tap",
+      "tap": "always a button",
+      "rule": "The main action",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "B1",
+      "name": "Ring",
+      "css_class": "btn ring tap",
+      "tap": "always a button",
+      "rule": "The one special action on a screen. Needs js/ring.js",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "B2",
+      "name": "Secondary",
+      "css_class": "btn secondary tap",
+      "tap": "always a button",
+      "rule": "Every other action. Add small for the small size",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "B6",
+      "name": "Dark Glass",
+      "css_class": "btn dark tap",
+      "tap": "always a button",
+      "rule": "The secondary button on a coloured card",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "C1",
+      "name": "Experience Card",
+      "css_class": "card",
+      "tap": "a link to the experience",
+      "rule": "Uses GL2 only",
+      "status": "approved"
+    },
+    {
+      "code": "C3",
+      "name": "Save Heart",
+      "css_class": "circle gl2 tap save",
+      "tap": "always a button",
+      "rule": "aria-pressed true = saved = filled heart",
+      "status": "approved"
+    },
+    {
+      "code": "C4",
+      "name": "Pill",
+      "css_class": "pill gl2",
+      "tap": "can be a button or not",
+      "rule": "If it can be tapped: <button>, class tap, and the down arrow at the end",
+      "status": "approved"
+    }
+  ],
+  "states": {
+    "pressed": "95% size, 70% strength",
+    "keyboard": "outline, only with a keyboard",
+    "off": "45% strength",
+    "saved": "filled heart"
+  }
+}
