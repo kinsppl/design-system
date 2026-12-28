@@ -1,6 +1,6 @@
 // M1 Slide: one behaviour for everything that is too long for its line (names, titles, one-liners, pill rows).
 // Timing is Kinsmusic's song title: 34 px a second, 2 s still at the end, back, 3 s rest, again.
-// In one card the lines take turns, top to bottom. A finger can always swipe the line; it then waits 2 s.
+// In one card the lines take turns, top to bottom. A finger or a mouse can always move the line; 2 s after letting go, it goes on by itself.
 // Text that fits never moves. With "reduce motion" on, nothing moves by itself.
 (() => {
   const SPEED = 34, STAY = 2000, AGAIN = 3000, START = 300;
@@ -20,9 +20,30 @@
   }
   const edges = el => { el.classList.toggle('more-left', el.scrollLeft > 1); el.classList.toggle('more-right', el.scrollLeft < room(el) - 1); };
 
+  // By hand. Finger, trackpad and wheel: the browser's own scrolling. Mouse: press and drag.
+  function hands(el) {
+    const now = () => { el.touched = performance.now(); };
+    for (const e of ['touchstart', 'touchmove', 'wheel']) el.addEventListener(e, now, { passive: true });
+    el.addEventListener('touchstart', () => { el.held = true; }, { passive: true });
+    for (const e of ['touchend', 'touchcancel']) el.addEventListener(e, () => { el.held = false; now(); }, { passive: true });
+    let from = null, dragged = false;
+    el.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button || room(el) < 2) return; from = { x: e.clientX, left: el.scrollLeft }; dragged = false; el.held = true; now(); });
+    el.addEventListener('pointermove', e => {
+      if (!from) return; const d = e.clientX - from.x;
+      if (!dragged && Math.abs(d) < 5) return;
+      if (!dragged) { dragged = true; el.setPointerCapture(e.pointerId); el.classList.add('dragging'); }
+      el.scrollLeft = from.left - d; now();
+    });
+    const up = () => { if (!from) return; from = null; el.held = false; el.classList.remove('dragging'); now(); };
+    addEventListener('pointerup', up); addEventListener('pointercancel', up);
+    el.addEventListener('dragstart', e => e.preventDefault());
+    // A drag is not a tap: it never opens the card or a tile.
+    el.addEventListener('click', e => { if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
+  }
+
   async function move(el, to) {
     while (el.isConnected) {
-      if (el.touched) { const t = el.touched; await wait(STAY); if (el.touched === t) el.touched = 0; continue; }
+      if (el.touched) { const t = el.touched; await wait(STAY); if (!el.held && el.touched === t) el.touched = 0; continue; }
       const from = el.scrollLeft, goal = to(); if (Math.abs(goal - from) < 1) return;
       const time = Math.abs(goal - from) / SPEED * 1000, t0 = performance.now();
       await new Promise(done => { const step = () => {
@@ -50,7 +71,7 @@
     const cards = new Set();
     document.querySelectorAll('.slide').forEach(el => {
       edges(el); el.addEventListener('scroll', () => edges(el), { passive: true });
-      for (const e of ['touchstart', 'touchmove', 'wheel', 'pointerdown']) el.addEventListener(e, () => { el.touched = performance.now(); }, { passive: true });
+      hands(el);
       cards.add(el.closest('.card') || el.parentElement);
     });
     cards.forEach(run);

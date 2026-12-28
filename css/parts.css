@@ -17,6 +17,9 @@
 /* M1 Slide: one line that slides by itself when its text is too long. Needs js/slide.js. The edge fades where there is more. */
 .slide { display: block; min-width: 0; white-space: nowrap; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; --l: 0px; --r: 0px; }
 .slide::-webkit-scrollbar { display: none; }
+/* finger, mouse drag, trackpad or wheel */
+.slide.more-left, .slide.more-right { cursor: grab; } .slide.dragging, .slide.dragging * { cursor: grabbing; }
+.slide, .card { user-select: none; -webkit-user-select: none; }   /* a drag moves the line, it never selects text */
 .slide.more-left { --l: 18px; } .slide.more-right { --r: 18px; }
 .slide:not(.pill-row) { -webkit-mask: linear-gradient(90deg, transparent, #000 var(--l), #000 calc(100% - var(--r)), transparent); mask: linear-gradient(90deg, transparent, #000 var(--l), #000 calc(100% - var(--r)), transparent); }
 .pill-row.slide { display: flex; }   /* pills are cut by the card's edge, so they need no fade */
@@ -51,11 +54,10 @@
 .card.person .about { margin: -6px 0 0; font: var(--t-small); letter-spacing: -.16px; text-shadow: 0 1px 6px rgb(0 0 0/.5); }
 .card.person h3:not(:has(.slide)) + .save + .about { max-width: 200px; }
 .card.person h3 { min-height: 0; }
-/* Trust row: the C7 seal, then the pills. The seal has no glass and no word, and it stays still: only the pills slide, passing behind it.
-   No mask here: a mask switches off the GL2 blur. */
-.trust { display: flex; gap: 8px; margin-top: auto; }
-.trust .verified { position: relative; z-index: 1; flex: none; display: block; width: 34px; height: 34px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 3px rgb(0 0 0/.45)); }
-.trust .pill-row { flex: 1; min-width: 0; margin-left: -25px; padding-left: 25px; }   /* starts behind the middle of the seal */
+/* Trust row: the C7 seal first, then the pills, all in one row that slides together (M1). The seal has no glass and no word. */
+.card.person .pill-row { margin-top: auto; }
+.pill-row .verified { flex: none; width: 34px; height: 34px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 3px rgb(0 0 0/.45)); }
+.pill-row .verified img { display: block; width: 100%; height: 100%; }
 
 /* C9 Experience Tile: one experience this person offers. Same tile as C6 on C1: C1 shows who, C8 shows what.
    Tapping it opens that experience. More than 3: the row slides (M1). */
