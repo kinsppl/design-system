@@ -193,6 +193,14 @@
       "status": "approved"
     },
     {
+      "code": "N9",
+      "name": "Floating Bar",
+      "css_class": "float",
+      "tap": "holds the main button",
+      "rule": "A price or a name beside the main action",
+      "status": "combined by rule: use it"
+    },
+    {
       "code": "N4",
       "name": "Tabs",
       "css_class": "tabs",
