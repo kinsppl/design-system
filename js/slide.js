@@ -18,12 +18,6 @@
     if (a.scrollWidth > h.clientWidth && n > 1) a.textContent = words.slice(0, --n).join(' ');
     b.textContent = words.slice(n).join(' '); if (!b.textContent) b.remove();
   }
-  // Names (data-lines="name"): first name on line 1, the rest on line 2. Each line can slide.
-  function name(h) {
-    const all = h.textContent.trim(), i = all.lastIndexOf(' '), parts = i < 0 ? [all] : [all.slice(0, i), all.slice(i + 1)];
-    h.textContent = ''; h.setAttribute('aria-label', all);
-    parts.forEach((t, n) => { const e = document.createElement('span'); e.className = n ? 'slide' : 'slide line-1'; e.textContent = t; h.append(e); });
-  }
   const edges = el => { el.classList.toggle('more-left', el.scrollLeft > 1); el.classList.toggle('more-right', el.scrollLeft < room(el) - 1); };
 
   async function move(el, to) {
@@ -53,7 +47,6 @@
   }
   function setup() {
     document.querySelectorAll('[data-lines="2"]').forEach(split);
-    document.querySelectorAll('[data-lines="name"]').forEach(name);
     const cards = new Set();
     document.querySelectorAll('.slide').forEach(el => {
       edges(el); el.addEventListener('scroll', () => edges(el), { passive: true });

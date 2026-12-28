@@ -40,8 +40,8 @@
 .host .seal { position: absolute; right: 4px; bottom: 4px; width: 24px; height: 24px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 2px rgb(0 0 0/.4)); }
 
 /* C8 Kinsperson Card: same frame, parts and text styles as C1, but taller (2:3), because the middle belongs to the face.
-   It reads as one story. Top, who they are: name (first, then last) and one-liner. Middle: the face, nothing over it.
-   Bottom, why to trust them: pills. Then what you can do together: the experiences they offer (C9).
+   It reads as one story. Top, who they are: name (1 line, or 2 when it is long) and one-liner. Middle: the face, nothing over it.
+   Bottom, why to trust them: the seal, then the pills. Then what you can do together: the experiences they offer (C9).
    The photo sits lower so the text stays off the face. The same photo, blurred, fills the space above it. */
 .card.person { aspect-ratio: 2/3; }
 .card.person > .back { max-width: none; inset: -40px auto auto -40px; width: 800%; height: 700%; object-fit: fill; filter: blur(16px); }   /* stretched, so only the plain corner of the photo shows */
@@ -49,7 +49,10 @@
 .card.person::before { background: linear-gradient(180deg, rgb(0 0 0/.6), rgb(0 0 0/.42) 28%, transparent 46%), linear-gradient(0deg, rgb(0 0 0/.82), rgb(0 0 0/.5) 26%, transparent 46%); }
 .card.person .about { margin: -6px 0 0; font: var(--t-small); letter-spacing: -.16px; text-shadow: 0 1px 6px rgb(0 0 0/.5); }
 .card.person .pill-row { margin-top: auto; }
-.pill .seal { width: 20px; height: 20px; margin-left: -5px; }   /* Verified pill: the seal, then the word */
+.card.person h3 { min-height: 42px; }   /* a 1-line name still keeps the one-liner below the heart */
+/* C7 Seal in the pill row: always first, on its own. No glass, no word. Same height as the pills. */
+.pill-row .verified { flex: none; width: 34px; height: 34px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 3px rgb(0 0 0/.45)); }
+.pill-row .verified img { display: block; width: 100%; height: 100%; }
 
 /* C9 Experience Tile: one experience this person offers. Same tile as C6 on C1: C1 shows who, C8 shows what.
    Tapping it opens that experience. More than 3: the row slides (M1). */
