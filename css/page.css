@@ -74,3 +74,9 @@ h3.k { margin: 0 0 8px; font: var(--p-name); letter-spacing: -.02em; } p.b, .she
 
 /* Safari: keep a date in the middle left of its field, like the other fields */
 .lab input[type=date] { -webkit-appearance: none; appearance: none; display: flex; align-items: center; min-width: 0; text-align: left; } .lab input[type=date]::-webkit-date-and-time-value { text-align: left; margin: 0; } .lab input[type=date]::-webkit-datetime-edit { line-height: 48px; padding: 0; }
+
+/* F6 Picture Picker: the P3 tiles as buttons. Chosen: navy outline and a check. */
+.photos.pick button { padding: 0; border: 0; background: var(--fill); cursor: pointer; } .photos.pick img { display: block; }
+.photos.pick button[aria-pressed=true] { box-shadow: 0 0 0 2px var(--white), 0 0 0 5px var(--navy); } .photos.pick { gap: 12px; padding: 4px; }
+.photos.pick button[aria-pressed=true]::after { content: ""; position: absolute; right: 6px; bottom: 6px; width: 24px; height: 24px; border-radius: 50%; background: var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/16px no-repeat; }
+.photos.pick button:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }

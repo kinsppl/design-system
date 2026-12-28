@@ -292,6 +292,14 @@
       "status": "combined by rule: use it"
     },
     {
+      "code": "F6",
+      "name": "Picture Picker",
+      "css_class": "photos pick",
+      "tap": "always buttons",
+      "rule": "Choosing a card picture from I1 and I2. One is always chosen. Never offer I3",
+      "status": "combined by rule: use it"
+    },
+    {
       "code": "F5",
       "name": "Add Your Own",
       "css_class": "btn secondary own",
