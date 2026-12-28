@@ -47,14 +47,15 @@
 .card.person > .back { max-width: none; inset: -40px auto auto -40px; width: 800%; height: 700%; object-fit: fill; filter: blur(16px); }   /* stretched, so only the plain corner of the photo shows */
 .card.person > .photo { top: 17%; height: 83%; object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
 .card.person::before { background: linear-gradient(180deg, rgb(0 0 0/.6), rgb(0 0 0/.42) 28%, transparent 46%), linear-gradient(0deg, rgb(0 0 0/.82), rgb(0 0 0/.5) 26%, transparent 46%); }
-/* One-liner: always 4 px under the name. 36 characters at most. Beside the heart it wraps to a second line; below the heart it has the full width. */
-.card.person .about { margin: -6px 0 0; font: var(--t-small); letter-spacing: -.16px; text-shadow: 0 1px 6px rgb(0 0 0/.5); text-wrap: pretty; }
+/* One-liner: always one line, always 4 px under the name. Too long: it slides (M1). Beside the heart it stops before the heart. */
+.card.person .about { margin: -6px 0 0; font: var(--t-small); letter-spacing: -.16px; text-shadow: 0 1px 6px rgb(0 0 0/.5); }
 .card.person h3:not(:has(.slide)) + .save + .about { max-width: 200px; }
-.card.person .pill-row { margin-top: auto; }
 .card.person h3 { min-height: 0; }
-/* C7 Seal in the pill row: always first, on its own. No glass, no word. Same height as the pills. */
-.pill-row .verified { flex: none; width: 34px; height: 34px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 3px rgb(0 0 0/.45)); }
-.pill-row .verified img { display: block; width: 100%; height: 100%; }
+/* Trust row: the C7 seal, then the pills. The seal has no glass and no word, and it stays still: only the pills slide, passing behind it.
+   No mask here: a mask switches off the GL2 blur. */
+.trust { display: flex; gap: 8px; margin-top: auto; }
+.trust .verified { position: relative; z-index: 1; flex: none; display: block; width: 34px; height: 34px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 3px rgb(0 0 0/.45)); }
+.trust .pill-row { flex: 1; min-width: 0; margin-left: -25px; padding-left: 25px; }   /* starts behind the middle of the seal */
 
 /* C9 Experience Tile: one experience this person offers. Same tile as C6 on C1: C1 shows who, C8 shows what.
    Tapping it opens that experience. More than 3: the row slides (M1). */
