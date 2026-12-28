@@ -6,6 +6,12 @@
   --white: #ffffff;
   --page: #f2f2f7;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, system-ui, sans-serif;
+  /* Type sizes on a photo card. Use only these. */
+  --t-price: 700 40px/44px var(--font);
+  --t-title: 700 28px/32px var(--font);   /* C2: experience title, Kinsperson name */
+  --t-line: 600 18px/24px var(--font);    /* one-liner, CAD */
+  --t-pill: 500 14px/20px var(--font);
+  --t-label: 500 13px/16px var(--font);
   --round: 999px;
   --gutter: 16px;
   --press: scale(0.95);
