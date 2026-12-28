@@ -39,16 +39,19 @@
 .host img:first-child { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
 .host .seal { position: absolute; right: 4px; bottom: 4px; width: 24px; height: 24px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 2px rgb(0 0 0/.4)); }
 
-/* C8 Kinsperson Card: same frame, parts and text styles as C1, but the middle belongs to the face.
-   Top: the name, always first name then last name. Bottom: one-liner, then pills. Nothing goes in between.
+/* C8 Kinsperson Card: same frame, parts and text styles as C1, but taller (2:3), because the middle belongs to the face.
+   Top: the name, always first name then last name. Bottom: one-liner, pills, then the experiences this person offers (C9).
    The photo sits a little lower so the name stays off the face. The same photo, blurred, fills the space above it. */
+.card.person { aspect-ratio: 2/3; }
 .card.person > .back { max-width: none; inset: -40px auto auto -40px; width: 800%; height: 700%; object-fit: fill; filter: blur(16px); }   /* stretched, so only the plain corner of the photo shows */
-.card.person > .photo { top: 14%; object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
+.card.person > .photo { top: 11%; height: 89%; object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
 .card.person::before { background: linear-gradient(180deg, rgb(0 0 0/.6), rgb(0 0 0/.42) 28%, transparent 46%), linear-gradient(0deg, rgb(0 0 0/.82), rgb(0 0 0/.5) 26%, transparent 46%); }
 .card.person .about { margin: auto 0 0; font: var(--t-small); letter-spacing: -.16px; text-shadow: 0 1px 6px rgb(0 0 0/.5); }
 .pill .seal { width: 20px; height: 20px; margin-left: -5px; }   /* Verified pill: the seal, then the word */
 
-/* C9 Activity Tile: a small picture of something this person does. Opens that experience. */
-.does { display: flex; gap: 10px; margin: 0 0 2px 2px; }
-.does a { width: 48px; height: 48px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
+/* C9 Experience Tile: one experience this person offers. Same tile as C6 on C1: C1 shows who, C8 shows what.
+   Tapping it opens that experience. More than 3: the row slides (M1). */
+.does { display: flex; gap: 10px; margin: 0 calc(-1 * var(--gutter)) -2px; padding: 2px var(--gutter); }
+.does.slide { display: flex; -webkit-mask: none; mask: none; }
+.does a { flex: none; width: 64px; height: 64px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
 .does img { display: block; width: 100%; height: 100%; object-fit: cover; }

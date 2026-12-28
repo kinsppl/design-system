@@ -15,5 +15,6 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 10. On a photo card, use only the `--t-` type sizes in `css/tokens.css`.
 11. C1 and C8 share one frame: outline, size, fade, heart, title, text styles. Change it once, in `.card`.
 12. Never put text or glass over a face. On C8 the name is at the top, everything else at the bottom.
+13. C8 always shows the experiences that person offers (C9). Never remove them: they tell a guest what they can do with this person.
 
 `old/` is history. Never use it.
