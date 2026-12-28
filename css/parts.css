@@ -28,17 +28,15 @@
 .host img:first-child { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
 .host .seal { position: absolute; right: 4px; bottom: 4px; width: 24px; height: 24px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 2px rgb(0 0 0/.4)); }
 
-/* C8 Kinsperson Card: same order as C1. Name, one-liner and pills at the top, C9 tiles at the bottom.
-   The photo sits lower so the text never covers the face. The same photo, blurred, fills the space above it. */
+/* C8 Kinsperson Card: same order as C1. The one-liner is the title, pills under it, name and seal above the C9 tiles.
+   The photo sits a little lower so the title stays off the face. The same photo, blurred, fills the space above it. */
 .card.person > .back { max-width: none; inset: -40px auto auto -40px; width: 800%; height: 700%; object-fit: fill; filter: blur(16px); }   /* stretched, so only the plain corner of the photo shows */
-.card.person > .photo { top: 25%; object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
-.card.person::before { background: linear-gradient(180deg, rgb(0 0 0/.62), rgb(0 0 0/.5) 34%, transparent 58%), linear-gradient(0deg, rgb(0 0 0/.55), transparent 30%); }
-.card.person h3 { width: calc(100% - 44px); text-wrap: balance; }
-.card.person h3 img { display: inline; width: 24px; height: 24px; margin-left: 5px; vertical-align: -2px; }
-.card.person h3 span { white-space: nowrap; }   /* keeps the seal beside the last word */
-.card.person .about { margin: 0; font: 500 14px/20px var(--font); text-shadow: 0 1px 4px rgb(0 0 0/.5); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card.person > .photo { top: 14%; object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
+.card.person::before { background: linear-gradient(180deg, rgb(0 0 0/.6), rgb(0 0 0/.42) 32%, transparent 50%), linear-gradient(0deg, rgb(0 0 0/.82), rgb(0 0 0/.5) 26%, transparent 46%); }
+.card.person .name { margin: auto 0 0; font: 700 20px/26px var(--font); letter-spacing: -.02em; text-shadow: 0 1px 4px rgb(0 0 0/.5); white-space: nowrap; }
+.card.person .name img { display: inline; width: 20px; height: 20px; margin-left: 4px; vertical-align: -3px; }
 
 /* C9 Activity Tile: a small picture of something this person does. Opens that experience. */
-.does { display: flex; gap: 10px; margin: auto 0 2px 2px; }
+.does { display: flex; gap: 10px; margin: 0 0 2px 2px; }
 .does a { width: 48px; height: 48px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
 .does img { display: block; width: 100%; height: 100%; object-fit: cover; }

@@ -61,7 +61,7 @@
       "name": "Kinsperson Card",
       "css_class": "card person",
       "tap": "a link to the profile",
-      "rule": "Same size, order and glass as C1. Name takes 2 lines at most; if it does not fit, the last name becomes its first letter",
+      "rule": "Same size, order and glass as C1. The one-liner is the title: 2 lines at most, never cut. The name is 1 line; if it does not fit, the last name becomes its first letter",
       "status": "waiting for approval"
     },
     {
