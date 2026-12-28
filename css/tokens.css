@@ -1,10 +1,10 @@
 /* Kinsppl tokens. The only place a colour, size or font is written down. */
 :root {
+  /* Text has two colours: navy, or white on photos and dark buttons. Never black or grey. */
   --navy: #000d33;
-  --nav-ink: #1a3152;
+  --quiet: rgb(0 13 51 / 0.65);   /* navy, softer: for small helper text */
   --white: #ffffff;
   --page: #f2f2f7;
-  --muted: #666666;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, system-ui, sans-serif;
   --round: 999px;
   --gutter: 16px;

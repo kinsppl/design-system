@@ -27,3 +27,16 @@
 .host { position: relative; width: 64px; height: 64px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
 .host img:first-child { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
 .host .seal { position: absolute; right: 4px; bottom: 4px; width: 24px; height: 24px; filter: drop-shadow(0 0 .75px rgb(0 0 0/.45)) drop-shadow(0 1px 2px rgb(0 0 0/.4)); }
+
+/* C8 Kinsperson Card: same size, outline and glass as C1 */
+.card.person::before { background: linear-gradient(0deg, rgb(0 0 0/.86), rgb(0 0 0/.62) 42%, transparent 78%); }
+.card.person > img { object-position: 50% 0; }
+.card.person .low { margin-top: auto; display: flex; flex-direction: column; }
+.card.person h3 { width: auto; display: flex; align-items: center; gap: 6px; }
+.card.person h3 img { width: 24px; height: 24px; }
+.card.person .about { margin: 0 0 10px; font: 500 14px/20px var(--font); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* C9 Activity Tile: a small picture of something this person does. Opens that experience. */
+.does { display: flex; gap: 8px; margin-top: 12px; }
+.does a { width: 56px; height: 56px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
+.does img { display: block; width: 100%; height: 100%; object-fit: cover; }

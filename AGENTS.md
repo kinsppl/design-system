@@ -8,7 +8,8 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 4. Do not copy styles from older Kinsppl code. It is not consistent.
 5. A part changes here first, after Jaywhy says yes. Then the screens follow.
 
-6. GL1 Nav Glass is always a button. GL2 Photo Glass can be a button or not.
-7. On a photo, use only GL2. A pill that can be tapped is a `<button>` with class `tap` and the down arrow at the end, and it opens something.
+6. Text is navy (`--navy`), or white on photos and dark buttons. Never black or grey. Softer helper text is `--quiet`.
+7. GL1 Nav Glass is always a button. GL2 Photo Glass can be a button or not.
+8. On a photo, use only GL2. A pill that can be tapped is a `<button>` with class `tap` and the down arrow at the end, and it opens something.
 
 `old/` is history. Never use it.

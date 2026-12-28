@@ -46,7 +46,7 @@
       "css_class": "btn dark tap",
       "tap": "always a button",
       "rule": "The secondary button on a coloured card",
-      "status": "waiting for approval"
+      "status": "approved"
     },
     {
       "code": "C1",
@@ -55,6 +55,22 @@
       "tap": "a link to the experience",
       "rule": "Uses GL2 only",
       "status": "approved"
+    },
+    {
+      "code": "C8",
+      "name": "Kinsperson Card",
+      "css_class": "card person",
+      "tap": "a link to the profile",
+      "rule": "Same size and glass as C1",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "C9",
+      "name": "Activity Tile",
+      "css_class": "does",
+      "tap": "a link to the experience",
+      "rule": "Up to 3 on a C8",
+      "status": "waiting for approval"
     },
     {
       "code": "C3",
