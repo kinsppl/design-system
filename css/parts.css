@@ -23,16 +23,17 @@
 .slide.more-left { --l: 18px; } .slide.more-right { --r: 18px; }
 .slide:not(.pill-row) { -webkit-mask: linear-gradient(90deg, transparent, #000 var(--l), #000 calc(100% - var(--r)), transparent); mask: linear-gradient(90deg, transparent, #000 var(--l), #000 calc(100% - var(--r)), transparent); }
 .pill-row.slide { display: flex; }   /* pills are cut by the card's edge, so they need no fade */
-.line-1 { display: block; white-space: nowrap; }
+/* M3 Rise: a title keeps 2 lines. More lines move up. With "reduce motion" on, the whole title shows. */
+.rise { display: block; max-height: 64px; max-height: 2lh; overflow: hidden; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { .rise { max-height: none; } }
 
 /* C1 Experience Card */
 .card { position: relative; isolation: isolate; box-sizing: border-box; width: 288px; aspect-ratio: 4/5; overflow: hidden; border: 3px solid var(--white); border-radius: 26px; box-shadow: 0 2px 12px rgb(0 0 0/.1); color: var(--white); display: flex; flex-direction: column; gap: 10px; padding: var(--gutter); }
-.card > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.card > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; border-radius: 23px; }
 .card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgb(0 0 0/.42), rgb(0 0 0/.38) 40%, transparent 62%), linear-gradient(0deg, rgb(0 0 0/.8), transparent 52%); }
 .card h3 { margin: 0; min-height: 40px; width: calc(100% - 52px); font: var(--t-title); letter-spacing: -.02em; filter: drop-shadow(0 1px 4px rgb(0 0 0/.5)); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.card h3:has(.line-1) { display: block; overflow: visible; }
+.card h3:has(.rise) { display: block; overflow: visible; }
 /* line 1 stays clear of the heart */
-.card h3 .slide:not(.line-1) { margin-right: -10px; }   /* line 2 is below the heart, so it can be a little wider */
 .card .save { position: absolute; top: 14px; right: 14px; }
 .card .end { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; }
 .price { margin: 0; font: var(--t-small); text-shadow: 0 1px 6px rgb(0 0 0/.5); }
@@ -47,12 +48,12 @@
    Bottom, why to trust them: the seal, then the pills. Then what you can do together: the experiences they offer (C9).
    The photo sits lower so the text stays off the face. The same photo, blurred, fills the space above it. */
 .card.person { aspect-ratio: 2/3; }
-.card.person > .back { max-width: none; inset: -40px auto auto -40px; width: 800%; height: 700%; object-fit: fill; filter: blur(16px); }   /* stretched, so only the plain corner of the photo shows */
+.card.person > .back { position: absolute; inset: 0; z-index: -2; border-radius: 23px; background: #000 0 0 / 3200% 2800%; }   /* the plain corner of the photo, enlarged. No blur filter: Safari does not cut a blurred layer to the round corners */
 .card.person > .photo { top: 17%; height: 83%; object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
 .card.person::before { background: linear-gradient(180deg, rgb(0 0 0/.6), rgb(0 0 0/.42) 28%, transparent 46%), linear-gradient(0deg, rgb(0 0 0/.82), rgb(0 0 0/.5) 26%, transparent 46%); }
 /* One-liner: always one line, always 4 px under the name. Too long: it slides (M1). Beside the heart it stops before the heart. */
 .card.person .about { margin: -6px 0 0; font: var(--t-small); letter-spacing: -.16px; text-shadow: 0 1px 6px rgb(0 0 0/.5); }
-.card.person h3:not(:has(.slide)) + .save + .about { max-width: 200px; }
+.card.person h3:not(.two) + .save + .about { max-width: 200px; }
 .card.person h3 { min-height: 0; }
 /* Trust row: the C7 seal first, then the pills, all in one row that slides together (M1). The seal has no glass and no word. */
 .card.person .pill-row { margin-top: auto; }
@@ -65,3 +66,6 @@
 .does.slide { display: flex; -webkit-mask: none; mask: none; }
 .does a { flex: none; width: 64px; height: 64px; border-radius: 18%; box-shadow: 0 0 0 2px var(--white); overflow: hidden; }
 .does img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* I1 Place Drawing and light pictures: a deeper navy shade behind the words, so white text stays readable */
+.card.drawn::before { background: linear-gradient(180deg, rgb(0 13 51/.66), rgb(0 13 51/.58) 34%, transparent 52%), linear-gradient(0deg, rgb(0 13 51/.84), rgb(0 13 51/.6) 20%, transparent 36%); }

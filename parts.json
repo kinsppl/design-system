@@ -105,11 +105,46 @@
       "status": "approved"
     },
     {
+      "code": "I1",
+      "name": "Place Drawing",
+      "css_class": "card drawn",
+      "tap": "no",
+      "rule": "Use it when the experience happens at that kind of place. It must match the real place.",
+      "status": "combined by rule: use it",
+      "files": "assets/images/place-*.jpg"
+    },
+    {
+      "code": "I2",
+      "name": "Light Art",
+      "css_class": "card (card drawn when the picture is light)",
+      "tap": "no",
+      "rule": "Use it when no drawing matches the place.",
+      "status": "combined by rule: use it",
+      "files": "assets/images/light-*.jpg"
+    },
+    {
+      "code": "I3",
+      "name": "People Photo",
+      "css_class": "card drawn",
+      "tap": "no",
+      "rule": "Only for mock-ups. A guest would think these people are the Kinsperson.",
+      "status": "combined by rule: use it",
+      "files": "assets/images/photo-*.jpg"
+    },
+    {
       "code": "M1",
       "name": "Slide",
       "css_class": "slide",
       "tap": "can be moved by finger or mouse",
-      "rule": "Anything too long for its line: name, title, one-liner, pill row, experience tiles. Needs js/slide.js. Text that fits never moves; lines in one card take turns",
+      "rule": "One line that is too long: one-liner, pill row, experience tiles. Titles use M3. Needs js/slide.js. Text that fits never moves; lines in one card take turns",
+      "status": "approved"
+    },
+    {
+      "code": "M3",
+      "name": "Rise",
+      "css_class": "data-lines=\"2\" on the h3",
+      "tap": "no",
+      "rule": "Title or name longer than 2 lines: moves up one line at a time, never sideways. Needs js/slide.js",
       "status": "approved"
     },
     {
@@ -117,7 +152,7 @@
       "name": "Card Title",
       "css_class": "h3 in card",
       "tap": "no",
-      "rule": "28 px. Experience title: up to 2 lines (data-lines=2). Kinsperson name: the same, 1 line when it fits, 2 when it is long. Then M1",
+      "rule": "28 px. Experience title: up to 2 lines (data-lines=2). Kinsperson name: the same, 1 line when it fits, 2 when it is long. Then M3",
       "status": "approved"
     },
     {
@@ -262,6 +297,14 @@
       "css_class": "photos",
       "tap": "the add tile and the x are buttons",
       "rule": "Adding photos to a profile. The first is the main photo",
+      "status": "combined by rule: use it"
+    },
+    {
+      "code": "F6",
+      "name": "Picture Picker",
+      "css_class": "photos pick",
+      "tap": "always buttons",
+      "rule": "Choosing a card picture from I1 and I2. One is always chosen. Never offer I3",
       "status": "combined by rule: use it"
     },
     {

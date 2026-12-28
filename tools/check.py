@@ -2,7 +2,7 @@
 
   python3 tools/check.py page.html [page2.html ...]        (needs: pip install playwright)
 
-Rules: text styles, text colours, button heights, contrast (WCAG AA 4.5:1), tap size, no sideways overflow, no missing pictures.
+Rules: text styles, text colours, button heights, contrast (WCAG AA 4.5:1), tap size, no sideways overflow, no missing pictures, no blurred layer inside round corners (Safari shows it square).
 Text on photos (.card) is checked for size only: its background is a picture."""
 import sys, json
 from playwright.sync_api import sync_playwright
@@ -12,7 +12,7 @@ COLOURS = {'0,13,51,1','0,13,51,0.65','255,255,255,1','11,79,43,1','107,71,0,1',
 HEIGHTS = {32, 40, 44, 48, 64}   # small, tab and choice, top bar, button; 64 = experience tile
 
 JS = r"""() => {
-  const out = {text:{}, colour:{}, height:{}, contrast:[], tap:[], overflow:[], picture:[]};
+  const out = {text:{}, colour:{}, height:{}, contrast:[], tap:[], overflow:[], picture:[], corners:[]};
   const rgba = c => { const m = c.match(/[\d.]+/g).map(Number); return [m[0],m[1],m[2],m[3] ?? 1]; };
   const over = (a,b) => [0,1,2].map(i => a[i]*a[3] + b[i]*(1-a[3])).concat(1);
   const photo = e => { if (e.closest('[data-photo]')) return true; for (let n=e; n; n=n.parentElement) if (getComputedStyle(n).backgroundImage.includes('url(')) return true; return false; };
@@ -31,6 +31,8 @@ JS = r"""() => {
     if (e.matches('.btn,.profile-pill,.tabs button,.k-btn,.k-profile-pill,.k-tabs button')) out.height[Math.round(e.offsetHeight)] ??= name;
     if (e.matches('button,a[href],input,textarea') && !e.closest('p,label') && (r.width < 24 || r.height < 24)) out.tap.push(name);
     if (r.right > innerWidth + 1 && !e.closest('.card,.k-card') && !scrolls(e)) out.overflow.push(name);
+    // Safari does not cut a blurred layer to its parent's round corners
+    if (s.filter.includes('blur')) for (let n=e.parentElement; n; n=n.parentElement) { const c = getComputedStyle(n); if (c.overflowX !== 'visible' && parseFloat(c.borderTopLeftRadius)) { out.corners.push(e.className); break; } }
     if (e.tagName === 'IMG' && e.complete && !e.naturalWidth) out.picture.push(e.src.slice(-40));
   }
   return out;
@@ -41,7 +43,7 @@ def judge(o):
     bad += [f'text style {k} ("{v}")' for k, v in o['text'].items() if k not in TEXT]
     bad += [f'text colour {k} ("{v}")' for k, v in o['colour'].items() if k not in COLOURS]
     bad += [f'button height {k} ("{v}")' for k, v in o['height'].items() if int(k) not in HEIGHTS]
-    for k in ('contrast', 'tap', 'overflow', 'picture'): bad += [f'{k}: {v}' for v in dict.fromkeys(o[k])]
+    for k in ('contrast', 'tap', 'overflow', 'picture', 'corners'): bad += [f'{k}: {v}' for v in dict.fromkeys(o[k])]
     return bad
 
 if __name__ == '__main__':

@@ -1,4 +1,4 @@
-// M1 Slide: one behaviour for everything that is too long for its line (names, titles, one-liners, pill rows).
+// M1 Slide: one-line things that are too long move sideways (one-liners, pill rows). M3 Rise: two-line titles and names move up.
 // Timing is Kinsmusic's song title: 34 px a second, 2 s still at the end, back, 3 s rest, again.
 // In one card the lines take turns, top to bottom. A finger or a mouse can always move the line; 2 s after letting go, it goes on by itself.
 // Text that fits never moves. With "reduce motion" on, nothing moves by itself.
@@ -9,14 +9,13 @@
   const room = el => el.scrollWidth - el.clientWidth;
   const seen = el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.top >= 0 && r.bottom <= innerHeight && r.left >= -1 && r.right <= innerWidth + 1; };
 
-  // Two-line titles (data-lines="2"): line 1 stays still, the rest goes on line 2, which slides.
-  function split(h) {
-    const all = h.dataset.text || (h.dataset.text = h.textContent.trim()), words = all.split(/\s+/);
-    h.textContent = ''; const a = document.createElement('span'), b = document.createElement('span');
-    a.className = 'line-1'; b.className = 'slide'; h.append(a, b); h.setAttribute('aria-label', all);
-    let n = 0; do { a.textContent = words.slice(0, ++n).join(' '); } while (n < words.length && a.scrollWidth <= h.clientWidth);
-    if (a.scrollWidth > h.clientWidth && n > 1) a.textContent = words.slice(0, --n).join(' ');
-    b.textContent = words.slice(n).join(' '); if (!b.textContent) b.remove();
+  // M3 Rise. Two-line titles (data-lines="2") wrap like normal text. A third line or more moves up, one line at a time. Never sideways.
+  const tall = el => el.scrollHeight - el.clientHeight;
+  const line = el => parseFloat(getComputedStyle(el).lineHeight);
+  function wrap(h) {
+    h.dataset.text = h.textContent.trim(); const s = document.createElement('span');
+    s.className = 'rise'; s.textContent = h.dataset.text; h.replaceChildren(s);
+    h.classList.toggle('two', s.clientHeight > line(s) * 1.5);
   }
   const edges = el => { el.classList.toggle('more-left', el.scrollLeft > 1); el.classList.toggle('more-right', el.scrollLeft < room(el) - 1); };
 
@@ -55,11 +54,26 @@
       if (!el.touched) return;
     }
   }
+  async function glide(el, goal) {
+    const from = el.scrollTop, time = Math.abs(goal - from) / SPEED * 1000, t0 = performance.now();
+    await new Promise(done => { const step = () => {
+      const p = time ? Math.min(1, (performance.now() - t0) / time) : 1;
+      el.scrollTop = from + (goal - from) * (0.5 - Math.cos(Math.PI * p) / 2);
+      p < 1 && el.isConnected ? requestAnimationFrame(step) : done();
+    }; requestAnimationFrame(step); });
+  }
+  async function rise(el) {
+    const one = line(el), more = Math.round(tall(el) / one);
+    await wait(STAY);
+    for (let i = 1; i <= more; i++) { await glide(el, i * one); await wait(STAY); }
+    await glide(el, 0);
+  }
   async function run(card) {
     await wait(START);
     while (card.isConnected) {
       let moved = false;
-      if (!calm.matches && !document.hidden) for (const el of card.querySelectorAll('.slide')) {
+      if (!calm.matches && !document.hidden) for (const el of card.querySelectorAll('.rise, .slide')) {
+        if (el.matches('.rise')) { if (tall(el) > 2 && seen(el)) { moved = true; await rise(el); } continue; }
         if (room(el) < 2 || !seen(el)) continue;
         moved = true; await move(el, () => room(el)); await wait(STAY); await move(el, () => 0);
       }
@@ -68,13 +82,14 @@
   }
   // Safe to call again when a new screen is shown: it only prepares what is visible and new.
   function setup() {
-    document.querySelectorAll('[data-lines="2"]').forEach(h => { if (h.clientWidth && !h.dataset.text) split(h); });
-    document.querySelectorAll('.slide').forEach(el => {
+    document.querySelectorAll('[data-lines="2"]').forEach(h => { if (h.clientWidth && !h.dataset.text) wrap(h); });
+    document.querySelectorAll('.rise, .slide').forEach(el => {
       if (!el.clientWidth || el.ready) return; el.ready = true;
-      edges(el); el.addEventListener('scroll', () => edges(el), { passive: true });
-      hands(el);
       const c = el.closest('.card') || el.parentElement;
       if (!c.running) { c.running = true; run(c); }
+      if (el.matches('.rise')) return;
+      edges(el); el.addEventListener('scroll', () => edges(el), { passive: true });
+      hands(el);
     });
   }
   window.kinsSlide = setup;
