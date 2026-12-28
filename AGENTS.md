@@ -18,6 +18,6 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 13. C8 always shows the experiences that person offers (C9). Never remove them: they tell a guest what they can do with this person.
 14. Every label in a button, pill or row sits in `<span class="t">`, so it is truly centred.
 15. Never lead a guest to an empty page: a choice with no results is off, and the main button says how many results it shows.
-16. Ask for sign-in only when it is needed (save, message, book), in a sheet, and bring the guest back to exactly where they were with the action done.
+16. Sign up and sign in are one S2 Modal over the page the guest is on, never a Kinsmusic sheet. After it, bring the guest back to exactly where they were.
 
 `old/` is history. Never use it.

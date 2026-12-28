@@ -29,10 +29,23 @@
 .row { box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; width: 100%; height: 52px; padding: 0 16px; border: 0; border-radius: 18px; background: var(--white); color: var(--navy); font: 600 16px/22px var(--font); letter-spacing: -.02em; text-align: left; box-shadow: 0 1px 4px rgb(0 0 0/.04); }
 .row small { font: 500 14px/20px var(--font); color: var(--quiet); }
 
-/* Sign-in sheet (Screen 4): who or what it is about, one line, the agreement above the button, then B7. */
-.who { display:flex; flex-direction:column; align-items:center; text-align:center; gap:0; padding:4px 0 0 }
-.who .host { width:72px; height:72px; margin-bottom:14px } .who h2 { font:600 22px/28px var(--font); letter-spacing:-.44px } .who p { margin:4px 0 0; font:400 15px/21px var(--font); color:var(--quiet) }
-.agree { margin:18px 0 14px; font:400 13px/19px var(--font); color:var(--quiet); text-align:center; text-wrap:pretty } .agree a { color:var(--navy); text-decoration:underline; text-underline-offset:2px }
-/* B7 Google Button: Google's own look (white, grey line, #1f1f1f text), required by Google. The only text that is not navy. */
-.btn.google { width:100%; color:#1f1f1f; background:#fff; border:1px solid #747775; gap:10px; font-weight:500; letter-spacing:0 }
-.alert { margin:14px 0 0; padding:12px 16px; border-radius:18px; background:#fff; font:500 14px/20px var(--font); text-align:center }
+/* S2 Modal: a white card in the middle, over the dimmed page. For sign up. X, tap outside and Escape close it. */
+.modal { position: fixed; z-index: 101; left: 16px; right: 16px; top: 50%; transform: translateY(-50%); box-sizing: border-box; max-width: 420px; max-height: calc(100dvh - 32px); margin: 0 auto; overflow-y: auto; padding: 28px 20px 24px; border-radius: 28px; background: var(--white); color: var(--navy); box-shadow: 0 16px 48px rgb(0 0 0/.3); text-align: center; }
+.modal .btn.round { position: absolute; top: 14px; right: 14px; }
+.modal .logo { display: block; height: 28px; margin: 0 auto 20px; }
+.modal .host { position: relative; display: block; width: 72px; height: 72px; margin: 0 auto 14px; }
+.modal h2 { display: block; margin: 0; font: 600 22px/28px var(--font); letter-spacing: -.02em; }
+.modal p { margin: 6px 0 18px; font: 400 15px/21px var(--font); color: var(--quiet); text-wrap: balance; }
+.modal p.note { margin: 12px 0 0; font: 400 13px/19px var(--font); } .modal a { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
+.or { display: flex; align-items: center; gap: 12px; margin: 16px 0; font: 400 13px/18px var(--font); color: var(--quiet); } .or::before, .or::after { content: ""; flex: 1; height: 1px; background: rgb(0 13 51/.12); }
+
+/* F3 Field: one line to type in, same height and shape as the buttons. Wrong = a red line and the reason under it, in words. */
+.field { position: relative; display: block; margin-bottom: 10px; }
+.field > svg { position: absolute; left: 18px; top: 15px; width: 18px; height: 18px; color: var(--quiet); pointer-events: none; }
+.field input { box-sizing: border-box; width: 100%; height: 48px; padding: 0 18px 0 46px; border: 0; border-radius: var(--round); background: rgb(0 13 51/.06); color: var(--navy); font: 500 16px/20px var(--font); letter-spacing: -.02em; outline: 0; }
+.field input::placeholder { color: var(--quiet); opacity: 1; font-weight: 400; } .field input:focus-visible { background: rgb(0 13 51/.1); }
+.field input[aria-invalid="true"] { box-shadow: inset 0 0 0 1.5px #c0262d; }
+.field-error { display: block; margin: -2px 18px 12px; font: 500 13px/18px var(--font); color: #c0262d; text-align: left; }
+
+/* B7 Google Button: Google's own look (white, grey line, #1f1f1f text), required by Google. */
+.btn.google { width: 100%; color: #1f1f1f; background: #fff; border: 1px solid #747775; gap: 10px; font-weight: 500; letter-spacing: 0; }

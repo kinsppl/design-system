@@ -49,6 +49,22 @@
       "status": "approved"
     },
     {
+      "code": "S2",
+      "name": "Modal",
+      "css_class": "modal",
+      "tap": "X, tap outside, Escape",
+      "rule": "A white card in the middle, for sign up",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "F3",
+      "name": "Field",
+      "css_class": "field",
+      "tap": "typed in",
+      "rule": "Same height as a button. Wrong = red line and the reason in words",
+      "status": "waiting for approval"
+    },
+    {
       "code": "B7",
       "name": "Google Button",
       "css_class": "btn google tap",
