@@ -89,6 +89,46 @@
       "status": "approved"
     },
     {
+      "code": "S1",
+      "name": "Sheet",
+      "css_class": "sheet",
+      "tap": "grabber, X, tap outside, Escape",
+      "rule": "Slides up from the bottom. Title and X at the top, main button last",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "B3",
+      "name": "Round Button",
+      "css_class": "btn secondary round tap",
+      "tap": "always a button",
+      "rule": "X and back on a sheet",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "F1",
+      "name": "Filter Pill",
+      "css_class": "btn secondary small tap",
+      "tap": "opens the filter sheet",
+      "rule": "Navy with the choice written on it once chosen",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "F2",
+      "name": "Choice",
+      "css_class": "btn secondary choice tap",
+      "tap": "always a button",
+      "rule": "Shows how many results it gives. Zero results = off",
+      "status": "waiting for approval"
+    },
+    {
+      "code": "L1",
+      "name": "Row",
+      "css_class": "row tap",
+      "tap": "can be a button or not",
+      "rule": "A white line in a list: text left, value right",
+      "status": "waiting for approval"
+    },
+    {
       "code": "C3",
       "name": "Save Heart",
       "css_class": "circle gl2 tap save",

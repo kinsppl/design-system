@@ -1,0 +1,28 @@
+/* S1 Sheet: from Kinsmusic (bottom-sheet.tsx). Slides up from the bottom. The page behind is dimmed and blurred.
+   Always: grabber, title, X (B3), content, then the main button last. Tap outside, X, swipe down and Escape all close it. */
+.sheet-back { position: fixed; z-index: 100; inset: 0; background: rgb(0 0 0/.45); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.sheet { position: fixed; z-index: 101; inset: auto 0 0; box-sizing: border-box; max-height: 92dvh; overflow-y: auto; overscroll-behavior: contain; padding: 0 16px max(24px, env(safe-area-inset-bottom)); border-radius: 28px 28px 0 0; background: var(--page); color: var(--navy); box-shadow: 0 -8px 40px rgb(0 0 0/.25); }
+.sheet::before { content: ""; display: block; width: 40px; height: 6px; margin: 12px auto 0; border-radius: 3px; background: rgb(0 13 51/.22); }
+.sheet > header { display: flex; align-items: center; justify-content: space-between; margin: 4px 0 14px; }
+.sheet h2 { margin: 0; font: 600 20px/26px var(--font); letter-spacing: -.02em; }
+.sheet h3 { margin: 0 0 10px; font: 600 16px/22px var(--font); letter-spacing: -.02em; }
+.sheet section { margin-bottom: 22px; }
+.sheet .actions { position: sticky; bottom: 0; display: flex; gap: 10px; margin: 0 -16px; padding: 10px 16px 0; background: linear-gradient(to top, var(--page) calc(100% - 10px), transparent); } .sheet .actions .primary { flex: 1; }
+
+/* B3 Round Button: X and back, the secondary look, 40 px */
+.btn.round { width: 40px; height: 40px; padding: 0; } .btn.round svg { width: 20px; height: 20px; }
+
+/* F1 Filter Pill: a small secondary button with the down arrow. With a choice made it turns navy and shows the choice. */
+.filters { display: flex; gap: 8px; margin: 0 -16px; padding: 0 16px 4px; overflow-x: auto; scrollbar-width: none; } .filters::-webkit-scrollbar { display: none; }
+.filters > * { flex: none; }
+.btn.secondary.on { color: var(--white); background: var(--navy); box-shadow: none; } .btn.secondary.on::after { display: none; }
+
+/* F2 Choice: one option in a sheet, with how many results it gives. Chosen = navy. No results = off, it can't be tapped. */
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn.choice { height: 40px; padding: 0 14px; font-size: 15px; gap: 6px; } .btn.choice small { font: 500 13px/1 var(--font); opacity: .65; position: relative; top: 1px; }
+.btn.choice .heart, .btn.small .heart { width: 14px; height: 14px; margin: 0 -1px 0 0; }
+
+/* L1 Row: a white line in a list. Text on the left, value on the right. From Kinsmusic's Language sheet. */
+.rows { display: flex; flex-direction: column; gap: 8px; }
+.row { box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; width: 100%; height: 52px; padding: 0 16px; border: 0; border-radius: 18px; background: var(--white); color: var(--navy); font: 600 16px/22px var(--font); letter-spacing: -.02em; text-align: left; box-shadow: 0 1px 4px rgb(0 0 0/.04); }
+.row small { font: 500 14px/20px var(--font); color: var(--quiet); }
