@@ -13,3 +13,9 @@
 .brands [aria-pressed="true"] .say { background: none; color: inherit; } .brands [aria-pressed="false"] .on, .brands [aria-pressed="true"] .off { display: none; }
 /* Examples of one brand show only in its own mode */
 body:not(.dark-mode) .only-dark, .dark-mode .only-light { display: none !important; }
+
+/* Scroll button: GL1 glass, floating at the bottom right. Two chevrons down = next big section. One chevron up = back to the top. Needs js/scroll.js */
+.scroller { position: fixed; z-index: 60; right: max(16px, calc(50% - 312px)); bottom: max(24px, env(safe-area-inset-bottom)); display: grid; place-items: center; width: 56px; height: 56px; padding: 0; border-radius: 50%; }
+.gl1.scroller { position: fixed; } .scroller svg { width: 28px; height: 28px; }
+.scroller .up, .scroller.end .down { display: none; } .scroller.end .up { display: block; }
+@media (orientation: landscape) and (max-height: 560px) { .scroller { bottom: max(12px, env(safe-area-inset-bottom)); width: 48px; height: 48px; } }

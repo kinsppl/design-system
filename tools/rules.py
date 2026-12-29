@@ -4,7 +4,6 @@ from tiles import tiles
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); e = html.escape
 G = json.load(open('rules.json'))['groups']; n = sum(len(g['rules']) for g in G)
 only = lambda g: {'kinsppl': ' only-light', 'bluejesus': ' only-dark'}.get(g['brand'], '')
-jump = ''.join(f'<a class="btn secondary small tap{only(g)}" href="#{g["id"]}"><span class="t">{e(g["name"])}</span></a>' for g in G)
 body = ''.join(f'<section id="{g["id"]}" class="{only(g).strip()}"><h2>{e(g["name"])}</h2><ul class="panel">' + ''.join(f'<li><b>{e(r["name"])}</b><span>{e(r["rule"])}</span></li>' for r in g['rules']) + '</ul></section>\n' for g in G)
 css = ''.join(f'<link rel="stylesheet" href="../css/{f}.css">\n' for f in ('tokens', 'glass', 'buttons', 'sheet', 'page', 'dark', 'brand'))
 os.makedirs('rules', exist_ok=True)
@@ -24,8 +23,8 @@ ul{{list-style:none;margin:0;display:grid;gap:16px}}li b{{display:block;font:var
 <body><main>
 <nav class="tabs sitenav" aria-label="JY Not design"><a href="../">Design system</a><a href="./" aria-current=page>Rules</a></nav>
 {tiles('../')}
-<section><h1>Rules</h1><div class="choices">{jump}</div></section>
 {body}</main>
 <script src="../js/mode.js"></script>
+<script src="../js/scroll.js"></script>
 </body></html>
 '''); print(n, 'rules')
