@@ -1,6 +1,6 @@
 """Checks a page against the Kinsppl design system. No opinions: every rule passes or fails.
 
-  python3 tools/check.py page.html [page2.html ...]        (needs: pip install playwright)
+  python3 tools/check.py [--dark] page.html [page2.html ...]        (--dark checks the same page in dark mode. Needs: pip install playwright)
 
 Rules: text styles, text colours, button heights, contrast (WCAG AA 4.5:1), tap size, no sideways overflow, no missing pictures, no blurred layer inside round corners (Safari shows it square).
 Text on photos (.card) is checked for size only: its background is a picture."""
@@ -8,7 +8,8 @@ import sys, json
 from playwright.sync_api import sync_playwright
 
 TEXT = {'700/40','700/28','600/22','600/18','600/16','500/16','400/16','400/15','500/14','600/13','400/13','600/15'}  # 600/15 = B1 Ring in the top bar
-COLOURS = {'0,13,51,1','0,13,51,0.65','255,255,255,1','11,79,43,1','107,71,0,1','192,38,45,1','143,29,34,1','31,31,31,1'}  # 31,31,31 = Google's own button
+COLOURS = {'122,107,43,1','255,255,255,0.75','0,13,51,1','0,13,51,0.65','255,255,255,1','11,79,43,1','107,71,0,1','192,38,45,1','143,29,34,1','31,31,31,1'}  # 31,31,31 = Google's own button
+DARK = {'122,107,43,1','255,255,255,1','255,255,255,0.75','0,0,0,1','0,13,51,1','29,34,48,1','74,222,128,1','255,212,121,1','255,154,143,1','31,31,31,1'}  # dark mode. 0,13,51 = only on B1 Ring, whose face stays silver
 HEIGHTS = {32, 40, 44, 48, 64}   # small, tab and choice, top bar, button; 64 = experience tile
 
 JS = r"""() => {
@@ -38,10 +39,10 @@ JS = r"""() => {
   return out;
 }"""
 
-def judge(o):
+def judge(o, colours=COLOURS):
     bad = []
     bad += [f'text style {k} ("{v}")' for k, v in o['text'].items() if k not in TEXT]
-    bad += [f'text colour {k} ("{v}")' for k, v in o['colour'].items() if k not in COLOURS]
+    bad += [f'text colour {k} ("{v}")' for k, v in o['colour'].items() if k not in colours]
     bad += [f'button height {k} ("{v}")' for k, v in o['height'].items() if int(k) not in HEIGHTS]
     for k in ('contrast', 'tap', 'overflow', 'picture', 'corners'): bad += [f'{k}: {v}' for v in dict.fromkeys(o[k])]
     return bad
@@ -50,10 +51,12 @@ if __name__ == '__main__':
     fails = 0
     with sync_playwright() as p:
         b = p.chromium.launch(); g = b.new_page(viewport={'width': 390, 'height': 844})
-        for u in sys.argv[1:]:
+        dark = '--dark' in sys.argv
+        for u in [a for a in sys.argv[1:] if a != '--dark']:
             import os
             g.goto(u if '://' in u else 'file://' + os.path.abspath(u)); g.wait_for_timeout(1200)
-            bad = judge(g.evaluate(JS)); fails += len(bad)
-            print('PASS' if not bad else 'FAIL', u); [print('   ', x) for x in bad]
+            if dark: g.evaluate("document.body.classList.add('dark-mode')"); g.wait_for_timeout(300)
+            bad = judge(g.evaluate(JS), DARK if dark else COLOURS); fails += len(bad)
+            print('PASS' if not bad else 'FAIL', u, '(dark)' if dark else ''); [print('   ', x) for x in bad]
         b.close()
     sys.exit(1 if fails else 0)

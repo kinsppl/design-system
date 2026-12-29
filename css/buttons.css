@@ -21,3 +21,8 @@
 
 /* B6 Dark Glass: the secondary button on a coloured card */
 .btn.dark { color: var(--white); background: rgb(36 36 36/.46); border: 1px solid rgb(255 255 255/.16); box-shadow: inset 1.5px 1.5px 1px rgb(255 255 255/.55), inset -1px -1px 1px rgb(255 255 255/.25); -webkit-backdrop-filter: blur(16px) saturate(140%); backdrop-filter: blur(16px) saturate(140%); }
+
+/* B11 Negative and B12 Warning: from the map. The same in light and dark. Negative is only the last step before something is gone for good. */
+.btn.negative { color: #fff; background: #B02A1B; } .btn.negative:active, .btn.negative.is-pressed { background: #8C2115; opacity: 1; }
+.btn.warning { color:#7a6b2b; background:linear-gradient(180deg,#f0edd2a1 0px,#ede8c494 1px,#ebe5bc8c 2px,#e9e3b789 3px,#e8e2b486 4px,#e7e1b084 5px,#e7e0ae82 6.5px,#e6dfab80 8px,#e6dfab80 calc(100% - 8px),#e7e0ae82 calc(100% - 6.5px),#e7e1b084 calc(100% - 5px),#e8e2b486 calc(100% - 4px),#e9e3b789 calc(100% - 3px),#ebe5bc8c calc(100% - 2px),#ede8c494 calc(100% - 1px),#f0edd2a1 calc(100% - 0px)),#fff; }
+.btn.negative:focus-visible, .btn.negative.is-focus { outline-color: #B02A1B; } .btn.warning:focus-visible, .btn.warning.is-focus { outline-color: currentColor; }

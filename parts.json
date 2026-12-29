@@ -6,7 +6,8 @@
       "css_class": "gl1",
       "tap": "always a button",
       "rule": "Top nav only",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "GL2",
@@ -14,7 +15,8 @@
       "css_class": "gl2",
       "tap": "can be a button or not",
       "rule": "Everything on a photo",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "B4",
@@ -22,7 +24,8 @@
       "css_class": "btn primary tap",
       "tap": "always a button",
       "rule": "The main action",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "B1",
@@ -30,7 +33,8 @@
       "css_class": "btn ring tap",
       "tap": "always a button",
       "rule": "The one special action on a screen. Needs js/ring.js",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "B2",
@@ -38,7 +42,8 @@
       "css_class": "btn secondary tap",
       "tap": "always a button",
       "rule": "Every other action. Add small for the small size",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "B6",
@@ -46,7 +51,8 @@
       "css_class": "btn dark tap",
       "tap": "always a button",
       "rule": "The secondary button on a coloured card",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "S2",
@@ -54,7 +60,8 @@
       "css_class": "modal",
       "tap": "X, tap outside, Escape",
       "rule": "Wide screens only: S1 becomes a white card in the middle",
-      "status": "approved"
+      "status": "approved",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "F3",
@@ -62,7 +69,8 @@
       "css_class": "field",
       "tap": "typed in",
       "rule": "Same height as a button. Wrong = red line and the reason in words",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "C10",
@@ -70,7 +78,8 @@
       "css_class": "finder",
       "tap": "a link to the account",
       "rule": "Always a circle, no seal. No photo = the person icon. Kinspeople are always the C6 tile with the seal",
-      "status": "approved"
+      "status": "approved",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "N5",
@@ -78,7 +87,8 @@
       "css_class": "profile-pill gl1 tap",
       "tap": "opens N6",
       "rule": "Top right when signed in. Twin of the logo pill. From the designer",
-      "status": "approved"
+      "status": "approved",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "N6",
@@ -86,7 +96,8 @@
       "css_class": "menu",
       "tap": "each line is a link",
       "rule": "Profile, Home, Saved, Messages, Bookings. From the designer",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "B7",
@@ -94,7 +105,8 @@
       "css_class": "btn google tap",
       "tap": "always a button",
       "rule": "Sign in only. Keep the look Google requires",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "C1",
@@ -102,7 +114,8 @@
       "css_class": "card",
       "tap": "a link to the experience",
       "rule": "Uses GL2 only",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "I1",
@@ -111,7 +124,8 @@
       "tap": "no",
       "rule": "Use it when the experience happens at that kind of place. It must match the real place.",
       "status": "combined by rule: use it",
-      "files": "assets/images/place-*.jpg"
+      "files": "assets/images/place-*.jpg",
+      "dark": "same in both"
     },
     {
       "code": "I2",
@@ -120,7 +134,8 @@
       "tap": "no",
       "rule": "Use it when no drawing matches the place.",
       "status": "combined by rule: use it",
-      "files": "assets/images/light-*.jpg"
+      "files": "assets/images/light-*.jpg",
+      "dark": "same in both"
     },
     {
       "code": "I3",
@@ -129,7 +144,8 @@
       "tap": "no",
       "rule": "Only for mock-ups. A guest would think these people are the Kinsperson.",
       "status": "combined by rule: use it",
-      "files": "assets/images/photo-*.jpg"
+      "files": "assets/images/photo-*.jpg",
+      "dark": "same in both"
     },
     {
       "code": "M1",
@@ -137,7 +153,8 @@
       "css_class": "slide",
       "tap": "can be moved by finger or mouse",
       "rule": "One line that is too long: one-liner, pill row, experience tiles. Titles use M3. Needs js/slide.js. Text that fits never moves; lines in one card take turns",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "M3",
@@ -145,7 +162,8 @@
       "css_class": "data-lines=\"2\" on the h3",
       "tap": "no",
       "rule": "Title or name longer than 2 lines: moves up one line at a time, never sideways. Needs js/slide.js",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "C2",
@@ -153,7 +171,8 @@
       "css_class": "h3 in card",
       "tap": "no",
       "rule": "28 px. Experience title: up to 2 lines (data-lines=2). Kinsperson name: the same, 1 line when it fits, 2 when it is long. Then M3",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "C8",
@@ -161,7 +180,8 @@
       "css_class": "card person",
       "tap": "a link to the profile",
       "rule": "Same frame as C1 but 2:3, because the middle belongs to the face: nothing goes over it. Top, who: name, and one-liner always 4 px under it (always 1 line, slides when too long). Bottom, trust: the seal alone, always first, no glass and no word; then pills. One row, slides together (rating, languages). Then what: C9",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "C9",
@@ -169,7 +189,8 @@
       "css_class": "does",
       "tap": "a link to the experience",
       "rule": "What this person offers. Same tile as C6: C1 shows who, C8 shows what. Always on C8. More than 3: the row slides",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "S1",
@@ -177,7 +198,8 @@
       "css_class": "sheet",
       "tap": "grabber, X, tap outside, Escape",
       "rule": "Slides up from the bottom. Title and X at the top, main button last",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "B3",
@@ -185,7 +207,8 @@
       "css_class": "btn secondary round tap",
       "tap": "always a button",
       "rule": "X and back on a sheet",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "F1",
@@ -193,7 +216,8 @@
       "css_class": "btn secondary small tap",
       "tap": "opens the filter sheet",
       "rule": "After a choice only the text changes, no highlight",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "F2",
@@ -201,7 +225,8 @@
       "css_class": "btn secondary choice tap",
       "tap": "always a button",
       "rule": "One per group, tap again to take it off. Chosen = navy, aria-pressed. Shows how many results it gives. Zero = off",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "L1",
@@ -209,7 +234,8 @@
       "css_class": "row tap",
       "tap": "can be a button or not",
       "rule": "A white line in a list: text left, value right",
-      "status": "approved"
+      "status": "approved",
+      "dark": "from the map"
     },
     {
       "code": "C3",
@@ -217,7 +243,8 @@
       "css_class": "circle gl2 tap save",
       "tap": "always a button",
       "rule": "aria-pressed true = saved = filled heart",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "C4",
@@ -225,7 +252,8 @@
       "css_class": "pill gl2",
       "tap": "can be a button or not",
       "rule": "If it can be tapped: <button>, class tap, and the down arrow at the end",
-      "status": "approved"
+      "status": "approved",
+      "dark": "same in both"
     },
     {
       "code": "N9",
@@ -233,7 +261,8 @@
       "css_class": "float",
       "tap": "holds the main button",
       "rule": "A price or a name beside the main action",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "N4",
@@ -241,7 +270,8 @@
       "css_class": "tabs",
       "tap": "always buttons",
       "rule": "Switches between lists on one page",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "from the map"
     },
     {
       "code": "N7",
@@ -249,7 +279,8 @@
       "css_class": "bar",
       "tap": "the arrow is a button",
       "rule": "Every page that is not a tab",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "N8",
@@ -257,7 +288,8 @@
       "css_class": "dock",
       "tap": "holds the main button",
       "rule": "The main action, always last",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "K0",
@@ -265,7 +297,8 @@
       "css_class": "panel",
       "tap": "no",
       "rule": "A white block on a page",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "from the map"
     },
     {
       "code": "K1",
@@ -273,7 +306,8 @@
       "css_class": "booking + facts",
       "tap": "no",
       "rule": "Who, what, when, where, how much",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "T1",
@@ -281,7 +315,8 @@
       "css_class": "tag good|wait|bad",
       "tap": "no",
       "rule": "The state of a booking, always with a word",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "B8",
@@ -289,7 +324,26 @@
       "css_class": "btn secondary danger",
       "tap": "always a button",
       "rule": "Cancel, leave, delete, report",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "from the map"
+    },
+    {
+      "code": "B11",
+      "name": "Negative",
+      "css_class": "btn negative tap",
+      "tap": "always a button",
+      "rule": "Filled red. Only the last step before something is gone for good",
+      "status": "from the map, waiting for yes",
+      "dark": "same in both"
+    },
+    {
+      "code": "B12",
+      "name": "Warning",
+      "css_class": "btn warning tap",
+      "tap": "always a button",
+      "rule": "Amber. Only to repair something broken",
+      "status": "from the map, waiting for yes",
+      "dark": "same in both"
     },
     {
       "code": "P3",
@@ -297,7 +351,8 @@
       "css_class": "photos",
       "tap": "the add tile and the x are buttons",
       "rule": "Adding photos to a profile. The first is the main photo",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "F7",
@@ -305,7 +360,8 @@
       "css_class": "lab > select",
       "tap": "always",
       "rule": "A short list of values, like a start and end time. Use F2 Choice when there are 8 or fewer",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "from the map"
     },
     {
       "code": "F6",
@@ -313,7 +369,8 @@
       "css_class": "photos pick",
       "tap": "always buttons",
       "rule": "Choosing a card picture from I1 and I2. One is always chosen. Never offer I3",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "F5",
@@ -321,7 +378,8 @@
       "css_class": "btn secondary own",
       "tap": "always a button",
       "rule": "The last button in a list of choices",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "F4",
@@ -329,7 +387,8 @@
       "css_class": "steps",
       "tap": "no",
       "rule": "Progress in a short setup",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "H1",
@@ -337,7 +396,8 @@
       "css_class": "hearts",
       "tap": "always buttons",
       "rule": "Feedback, 1 to 5",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "M2",
@@ -345,7 +405,8 @@
       "css_class": "msg, msg me",
       "tap": "no",
       "rule": "Chat",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "P1",
@@ -353,7 +414,8 @@
       "css_class": "pin",
       "tap": "no",
       "rule": "Start: both people swap a PIN",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
     },
     {
       "code": "P2",
@@ -361,7 +423,53 @@
       "css_class": "clock",
       "tap": "no",
       "rule": "Time left together",
-      "status": "combined by rule: use it"
+      "status": "combined by rule: use it",
+      "dark": "made to match, waiting for yes"
+    },
+    {
+      "code": "F8",
+      "name": "Switch",
+      "css_class": "switch",
+      "tap": "the whole row",
+      "rule": "One setting, on or off, at once",
+      "status": "from the map, waiting for yes",
+      "dark": "from the map"
+    },
+    {
+      "code": "L2",
+      "name": "Icon Row",
+      "css_class": "row icon-row tap",
+      "tap": "can be a button or not",
+      "rule": "L1 with a round icon and a second line",
+      "status": "from the map, waiting for yes",
+      "dark": "from the map"
+    },
+    {
+      "code": "M4",
+      "name": "Toast",
+      "css_class": "toast, toast act",
+      "tap": "no",
+      "rule": "One short message that goes away by itself. With a button only to take something back (Undo)",
+      "status": "from the map, waiting for yes",
+      "dark": "from the map"
+    },
+    {
+      "code": "B10",
+      "name": "Ring Circle",
+      "css_class": "ring-circle gl1 tap",
+      "tap": "always a button",
+      "rule": "B1's moving ring around a round picture. One on a page. Needs js/ring.js",
+      "status": "from the map, waiting for yes",
+      "dark": "from the map"
+    },
+    {
+      "code": "S3",
+      "name": "Welcome Sheet",
+      "css_class": "sheet navy",
+      "tap": "one Ring button",
+      "rule": "First visit only. S1 in navy: logo, title, one line, B1, then the terms",
+      "status": "from the map, waiting for yes",
+      "dark": "same in both"
     }
   ],
   "states": {
@@ -369,5 +477,13 @@
     "keyboard": "outline, only with a keyboard",
     "off": "45% strength",
     "saved": "filled heart"
+  },
+  "modes": {
+    "light": "no class. Kinsppl",
+    "dark": "class=\"dark-mode\" on body, css/dark.css loaded last. Bluejesus",
+    "low power": "class=\"dark-mode saver\""
+  },
+  "retired": {
+    "B9": "SOS, out of scope. Never use this code again"
   }
 }
