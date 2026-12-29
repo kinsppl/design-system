@@ -270,7 +270,7 @@
    "rules": [
     {
      "name": "Logos",
-     "rule": "Never recolor, stretch, outline or retype a logo.",
+     "rule": "Never recolor, stretch, outline or retype a logo. On a dark background, Kinsppl uses its white logo (assets/kinsppl-logo-white.png), never the navy one on a white pill.",
      "from": "Your Claude design system"
     },
     {
