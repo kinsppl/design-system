@@ -1,6 +1,8 @@
-# Kinsppl parts: rules for AI
+# JY Not design system: rules for AI
 
-This repo is the only source for Kinsppl parts. Read it before writing any Kinsppl screen.
+Two brands share these parts. Kinsppl is light. Bluejesus is dark.
+
+This repo is the only source for the parts of both brands. Read it before writing any screen.
 
 1. Use only parts listed in `parts.json`. Copy them as they are.
 2. Use only values from `css/tokens.css`. Never write a new colour, size or shadow in a screen.
@@ -26,5 +28,8 @@ This repo is the only source for Kinsppl parts. Read it before writing any Kinsp
 20. A screen is right only when `python3 tools/check.py page.html` says PASS. Fix every FAIL before showing it.
 21. Pictures come from `assets/images/`. I1 Place Drawing only when the experience is at that kind of place. Otherwise I2 Light Art. I3 People Photo only in mock-ups, never on the live site: a guest would think those people are the Kinsperson.
 22. A light picture needs `drawn` on the card, so white words stay readable.
+23. One part, two modes. Dark is `class="dark-mode"` on `<body>` with `css/dark.css` loaded last. The HTML and classes are the same in both. Never write a dark colour in a product, and never make a second part for dark.
+24. In dark mode the names keep their job, not their colour: `--navy` is text and the main action (white), `--white` is a raised surface (dark blue), `--page` is black. So rule 6 reads: text is white, and black on white buttons.
+25. When a part changes, change it in both modes. Check both: `python3 tools/check.py index.html` and `python3 tools/check.py --dark index.html`.
 
 `old/` is history. Never use it.

@@ -97,9 +97,9 @@
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(setup);
 })();
 
-// B1 Ring: plays the recorded silver colours around every .k-btn.k-ring. Same picture and timing as Kinsmusic.
+// B1 Ring: plays the recorded silver colours around every .k-btn.k-ring and .k-ringline. Same picture and timing as Kinsmusic.
 (() => {
-  const all = document.querySelectorAll('.k-btn.k-ring'); if (!all.length) return;
+  const all = document.querySelectorAll('.k-btn.k-ring, .k-ringline'); if (!all.length) return;
   const img = new Image(), reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   img.onload = () => {
     const c = document.createElement('canvas'), w = c.width = img.width, h = c.height = img.height, x = c.getContext('2d');
