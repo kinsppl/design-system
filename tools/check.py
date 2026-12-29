@@ -10,6 +10,8 @@ from playwright.sync_api import sync_playwright
 TEXT = {'700/40','700/28','600/22','600/18','600/16','500/16','400/16','400/15','500/14','600/13','400/13','600/15'}  # 600/15 = B1 Ring in the top bar
 COLOURS = {'122,107,43,1','255,255,255,0.75','0,13,51,1','0,13,51,0.65','255,255,255,1','11,79,43,1','107,71,0,1','192,38,45,1','143,29,34,1','31,31,31,1'}  # 31,31,31 = Google's own button
 DARK = {'122,107,43,1','255,255,255,1','255,255,255,0.75','0,0,0,1','0,13,51,1','29,34,48,1','74,222,128,1','255,212,121,1','255,154,143,1','31,31,31,1'}  # dark mode. 0,13,51 = only on B1 Ring, whose face stays silver
+KM_TEXT = {'600/17','500/16','500/15','600/14','500/14','400/14','600/11','500/11','500/12','600/34','600/72','500/24'}   # only inside .km: Kinsmusic, copied from the live page
+KM_COLOURS = {'255,255,255,0.65','194,65,110,1','153,53,86,1','74,74,74,1','46,75,145,1','29,107,52,1'}
 HEIGHTS = {32, 40, 44, 48, 64}   # small, tab and choice, top bar, button; 64 = experience tile
 
 JS = r"""() => {
@@ -25,8 +27,8 @@ JS = r"""() => {
     const s = getComputedStyle(e), r = e.getBoundingClientRect(), own = [...e.childNodes].some(n => n.nodeType===3 && n.textContent.trim()) || (/INPUT|TEXTAREA/.test(e.tagName) && !/checkbox|radio/.test(e.type));
     const off = e.closest(':disabled,.is-off,.is-pressed'), name = ((e.textContent || e.placeholder || String(e.className))+'').trim().slice(0,30);
     if (own && s.visibility !== 'hidden' && r.width > 1) {
-      const k = s.fontWeight + '/' + parseFloat(s.fontSize); out.text[k] ??= name;
-      if (!e.closest('.card,.k-card')) { const c = rgba(s.color); out.colour[c.join()] ??= name;
+      const km = e.closest('.km') ? 'km ' : '', k = km + s.fontWeight + '/' + parseFloat(s.fontSize); out.text[k] ??= name;
+      if (!e.closest('.card,.k-card')) { const c = rgba(s.color); out.colour[km + c.join()] ??= name;
         if (!off && !e.closest('.gl2,.btn.dark,.k-gl2,.k-btn.k-dark') && !photo(e)) { const b = back(e), f = over(c,b), x = lum(f), y = lum(b), q = (Math.max(x,y)+.05)/(Math.min(x,y)+.05); if (q < 4.5) out.contrast.push(name + ' ' + q.toFixed(2)); } }
     }
     if (e.matches('.btn,.profile-pill,.tabs button,.k-btn,.k-profile-pill,.k-tabs button')) out.height[Math.round(e.offsetHeight)] ??= name;
@@ -41,8 +43,8 @@ JS = r"""() => {
 
 def judge(o, colours=COLOURS):
     bad = []
-    bad += [f'text style {k} ("{v}")' for k, v in o['text'].items() if k not in TEXT]
-    bad += [f'text colour {k} ("{v}")' for k, v in o['colour'].items() if k not in colours]
+    bad += [f'text style {k} ("{v}")' for k, v in o['text'].items() if not (k in TEXT or k[:3] == 'km ' and k[3:] in TEXT | KM_TEXT)]
+    bad += [f'text colour {k} ("{v}")' for k, v in o['colour'].items() if not (k in colours or k[:3] == 'km ' and k[3:] in colours | KM_COLOURS)]
     bad += [f'button height {k} ("{v}")' for k, v in o['height'].items() if int(k) not in HEIGHTS]
     for k in ('contrast', 'tap', 'overflow', 'picture', 'corners'): bad += [f'{k}: {v}' for v in dict.fromkeys(o[k])]
     return bad

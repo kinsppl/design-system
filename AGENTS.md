@@ -35,5 +35,6 @@ This repo is the only source for the parts of both brands. Read it before writin
 27. A new decision goes into `rules.json` in the same change that uses it, so it is never only in a chat.
 28. Never use a code again after its part is gone (`retired` in `parts.json`).
 29. An example of one brand shows only in its own mode: `only-light` for Kinsppl, `only-dark` for Bluejesus. Never show Bluejesus in light.
+30. Kinsmusic parts are in `css/music.css`, inside `class="km"`. They are light only. A song title or a place name that is too long uses M1 Slide.
 
 `old/` is history. Never use it.
