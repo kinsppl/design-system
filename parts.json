@@ -7,7 +7,13 @@
       "tap": "always a button",
       "rule": "Top nav only",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "GL2",
@@ -16,7 +22,13 @@
       "tap": "can be a button or not",
       "rule": "Everything on a photo",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "B4",
@@ -25,7 +37,13 @@
       "tap": "always a button",
       "rule": "The main action",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "B1",
@@ -34,7 +52,13 @@
       "tap": "always a button",
       "rule": "The one special action on a screen. Needs js/ring.js",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "B2",
@@ -43,7 +67,13 @@
       "tap": "always a button",
       "rule": "Every other action. Add small for the small size",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "B6",
@@ -52,7 +82,12 @@
       "tap": "always a button",
       "rule": "The secondary button on a coloured card",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic"
+      ]
     },
     {
       "code": "S2",
@@ -61,7 +96,11 @@
       "tap": "X, tap outside, Escape",
       "rule": "Wide screens only: S1 becomes a white card in the middle",
       "status": "approved",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "F3",
@@ -70,7 +109,12 @@
       "tap": "typed in",
       "rule": "Same height as a button. Wrong = red line and the reason in words",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Offline Map"
+      ]
     },
     {
       "code": "C10",
@@ -79,7 +123,11 @@
       "tap": "a link to the account",
       "rule": "Always a circle, no seal. No photo = the person icon. Kinspeople are always the C6 tile with the seal",
       "status": "approved",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "N5",
@@ -88,7 +136,11 @@
       "tap": "opens N6",
       "rule": "Top right when signed in. Twin of the logo pill. From the designer",
       "status": "approved",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "N6",
@@ -97,7 +149,11 @@
       "tap": "each line is a link",
       "rule": "Profile, Home, Saved, Messages, Bookings. From the designer",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "B7",
@@ -106,7 +162,11 @@
       "tap": "always a button",
       "rule": "Sign in only. Keep the look Google requires",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "C1",
@@ -115,7 +175,11 @@
       "tap": "a link to the experience",
       "rule": "Uses GL2 only",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "I1",
@@ -125,7 +189,11 @@
       "rule": "Use it when the experience happens at that kind of place. It must match the real place.",
       "status": "combined by rule: use it",
       "files": "assets/images/place-*.jpg",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "I2",
@@ -135,7 +203,11 @@
       "rule": "Use it when no drawing matches the place.",
       "status": "combined by rule: use it",
       "files": "assets/images/light-*.jpg",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "I3",
@@ -145,7 +217,11 @@
       "rule": "Only for mock-ups. A guest would think these people are the Kinsperson.",
       "status": "combined by rule: use it",
       "files": "assets/images/photo-*.jpg",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "M1",
@@ -154,7 +230,12 @@
       "tap": "can be moved by finger or mouse",
       "rule": "One line that is too long: one-liner, pill row, experience tiles. Titles use M3. Needs js/slide.js. Text that fits never moves; lines in one card take turns",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic"
+      ]
     },
     {
       "code": "M3",
@@ -163,7 +244,11 @@
       "tap": "no",
       "rule": "Title or name longer than 2 lines: moves up one line at a time, never sideways. Needs js/slide.js",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "C2",
@@ -172,7 +257,11 @@
       "tap": "no",
       "rule": "28 px. Experience title: up to 2 lines (data-lines=2). Kinsperson name: the same, 1 line when it fits, 2 when it is long. Then M3",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "C8",
@@ -181,7 +270,11 @@
       "tap": "a link to the profile",
       "rule": "Same frame as C1 but 2:3, because the middle belongs to the face: nothing goes over it. Top, who: name, and one-liner always 4 px under it (always 1 line, slides when too long). Bottom, trust: the seal alone, always first, no glass and no word; then pills. One row, slides together (rating, languages). Then what: C9",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "C9",
@@ -190,7 +283,11 @@
       "tap": "a link to the experience",
       "rule": "What this person offers. Same tile as C6: C1 shows who, C8 shows what. Always on C8. More than 3: the row slides",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "S1",
@@ -199,7 +296,13 @@
       "tap": "grabber, X, tap outside, Escape",
       "rule": "Slides up from the bottom. Title and X at the top, main button last",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "B3",
@@ -208,7 +311,13 @@
       "tap": "always a button",
       "rule": "X and back on a sheet",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "F1",
@@ -217,7 +326,11 @@
       "tap": "opens the filter sheet",
       "rule": "After a choice only the text changes, no highlight",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "F2",
@@ -226,7 +339,12 @@
       "tap": "always a button",
       "rule": "One per group, tap again to take it off. Chosen = navy, aria-pressed. Shows how many results it gives. Zero = off",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Offline Map"
+      ]
     },
     {
       "code": "L1",
@@ -235,7 +353,13 @@
       "tap": "can be a button or not",
       "rule": "A white line in a list: text left, value right",
       "status": "approved",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "C3",
@@ -244,7 +368,11 @@
       "tap": "always a button",
       "rule": "aria-pressed true = saved = filled heart",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "C4",
@@ -253,7 +381,13 @@
       "tap": "can be a button or not",
       "rule": "If it can be tapped: <button>, class tap, and the down arrow at the end",
       "status": "approved",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "N9",
@@ -262,7 +396,11 @@
       "tap": "holds the main button",
       "rule": "A price or a name beside the main action",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "N4",
@@ -271,7 +409,12 @@
       "tap": "always buttons",
       "rule": "Switches between lists on one page",
       "status": "combined by rule: use it",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Offline Map"
+      ]
     },
     {
       "code": "N7",
@@ -280,7 +423,11 @@
       "tap": "the arrow is a button",
       "rule": "Every page that is not a tab",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "N8",
@@ -289,7 +436,11 @@
       "tap": "holds the main button",
       "rule": "The main action, always last",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "K0",
@@ -298,7 +449,12 @@
       "tap": "no",
       "rule": "A white block on a page",
       "status": "combined by rule: use it",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Offline Map"
+      ]
     },
     {
       "code": "K1",
@@ -307,7 +463,11 @@
       "tap": "no",
       "rule": "Who, what, when, where, how much",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "T1",
@@ -316,7 +476,12 @@
       "tap": "no",
       "rule": "The state of a booking, always with a word",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Offline Map"
+      ]
     },
     {
       "code": "B8",
@@ -325,7 +490,12 @@
       "tap": "always a button",
       "rule": "Cancel, leave, delete, report",
       "status": "combined by rule: use it",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Offline Map"
+      ]
     },
     {
       "code": "B11",
@@ -334,7 +504,11 @@
       "tap": "always a button",
       "rule": "Filled red. Only the last step before something is gone for good",
       "status": "from the map, waiting for yes",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "shared",
+      "used_in": [
+        "Offline Map"
+      ]
     },
     {
       "code": "B12",
@@ -343,7 +517,11 @@
       "tap": "always a button",
       "rule": "Amber. Only to repair something broken",
       "status": "from the map, waiting for yes",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "shared",
+      "used_in": [
+        "Offline Map"
+      ]
     },
     {
       "code": "P3",
@@ -352,7 +530,11 @@
       "tap": "the add tile and the x are buttons",
       "rule": "Adding photos to a profile. The first is the main photo",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "F7",
@@ -361,7 +543,12 @@
       "tap": "always",
       "rule": "A short list of values, like a start and end time. Use F2 Choice when there are 8 or fewer",
       "status": "combined by rule: use it",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Offline Map"
+      ]
     },
     {
       "code": "F6",
@@ -370,7 +557,11 @@
       "tap": "always buttons",
       "rule": "Choosing a card picture from I1 and I2. One is always chosen. Never offer I3",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "F5",
@@ -379,7 +570,11 @@
       "tap": "always a button",
       "rule": "The last button in a list of choices",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "F4",
@@ -388,7 +583,11 @@
       "tap": "no",
       "rule": "Progress in a short setup",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "H1",
@@ -397,7 +596,11 @@
       "tap": "always buttons",
       "rule": "Feedback, 1 to 5",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "M2",
@@ -406,7 +609,11 @@
       "tap": "no",
       "rule": "Chat",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "P1",
@@ -415,7 +622,11 @@
       "tap": "no",
       "rule": "Start: both people swap a PIN",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "P2",
@@ -424,7 +635,11 @@
       "tap": "no",
       "rule": "Time left together",
       "status": "combined by rule: use it",
-      "dark": "made to match, waiting for yes"
+      "dark": "made to match, waiting for yes",
+      "home": "kinsppl",
+      "used_in": [
+        "Kinsppl"
+      ]
     },
     {
       "code": "F8",
@@ -433,7 +648,11 @@
       "tap": "the whole row",
       "rule": "One setting, on or off, at once",
       "status": "from the map, waiting for yes",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "map",
+      "used_in": [
+        "Offline Map"
+      ]
     },
     {
       "code": "L2",
@@ -442,7 +661,11 @@
       "tap": "can be a button or not",
       "rule": "L1 with a round icon and a second line",
       "status": "from the map, waiting for yes",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "map",
+      "used_in": [
+        "Offline Map"
+      ]
     },
     {
       "code": "M4",
@@ -451,7 +674,11 @@
       "tap": "no",
       "rule": "One short message that goes away by itself. With a button only to take something back (Undo)",
       "status": "from the map, waiting for yes",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "map",
+      "used_in": [
+        "Offline Map"
+      ]
     },
     {
       "code": "B10",
@@ -460,7 +687,11 @@
       "tap": "always a button",
       "rule": "B1's moving ring around a round picture. One on a page. Needs js/ring.js",
       "status": "from the map, waiting for yes",
-      "dark": "from the map"
+      "dark": "from the map",
+      "home": "map",
+      "used_in": [
+        "Offline Map"
+      ]
     },
     {
       "code": "S3",
@@ -469,7 +700,12 @@
       "tap": "one Ring button",
       "rule": "First visit only. S1 in navy: logo, title, one line, B1, then the terms",
       "status": "from the map, waiting for yes",
-      "dark": "same in both"
+      "dark": "same in both",
+      "home": "shared",
+      "used_in": [
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "N1",
@@ -478,7 +714,11 @@
       "tap": "no",
       "rule": "Pictures only, three places at most. Each has an aria-label",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "shared",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "N2",
@@ -487,7 +727,11 @@
       "tap": "no",
       "rule": "Only on the navy banner",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "N3",
@@ -496,7 +740,11 @@
       "tap": "always",
       "rule": "Always at the bottom, over N1",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "N10",
@@ -505,7 +753,13 @@
       "tap": "always",
       "rule": "Top left on every Kins site. Opens N11",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic",
+        "Offline Map"
+      ]
     },
     {
       "code": "N11",
@@ -514,7 +768,12 @@
       "tap": "no",
       "rule": "In S4. Never lists the place you are on",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic"
+      ]
     },
     {
       "code": "N12",
@@ -523,7 +782,12 @@
       "tap": "no",
       "rule": "The last line of a page",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic"
+      ]
     },
     {
       "code": "B5",
@@ -532,7 +796,11 @@
       "tap": "always",
       "rule": "Only on navy. aria-pressed true = pushed in",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "C11",
@@ -541,7 +809,11 @@
       "tap": "no",
       "rule": "What plays now, and where",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "C12",
@@ -550,7 +822,11 @@
       "tap": "no",
       "rule": "Pink = guest, blue = our own (auto), aria-current = playing",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "C13",
@@ -559,7 +835,11 @@
       "tap": "no",
       "rule": "Always in the queue",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "C14",
@@ -568,7 +848,11 @@
       "tap": "always",
       "rule": "Opens something. One line and a GL2 pill",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "T2",
@@ -577,7 +861,11 @@
       "tap": "no",
       "rule": "Only when it costs nothing",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "S4",
@@ -586,7 +874,12 @@
       "tap": "no",
       "rule": "A menu over the page",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "shared",
+      "used_in": [
+        "Kinsppl",
+        "Kinsmusic"
+      ]
     },
     {
       "code": "L3",
@@ -595,7 +888,11 @@
       "tap": "always",
       "rule": "The main places in a menu sheet",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "L4",
@@ -604,7 +901,11 @@
       "tap": "no",
       "rule": "Name left, value right",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "M5",
@@ -613,7 +914,11 @@
       "tap": "no",
       "rule": "A guest message with its length",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "M6",
@@ -622,7 +927,11 @@
       "tap": "no",
       "rule": "After a song is added. One thing to do",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "M7",
@@ -631,7 +940,11 @@
       "tap": "no",
       "rule": "Stands in until the real thing arrives",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "K2",
@@ -640,7 +953,11 @@
       "tap": "no",
       "rule": "One fact and a link",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "K3",
@@ -649,7 +966,11 @@
       "tap": "no",
       "rule": "One number that matters",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     },
     {
       "code": "K4",
@@ -658,7 +979,11 @@
       "tap": "no",
       "rule": "Two short facts, side by side",
       "status": "from Kinsmusic, waiting for yes",
-      "dark": "light only: Kinsmusic. Put it inside class km"
+      "dark": "light only: Kinsmusic. Put it inside class km",
+      "home": "kinsmusic",
+      "used_in": [
+        "Kinsmusic"
+      ]
     }
   ],
   "states": {
@@ -674,5 +999,11 @@
   },
   "retired": {
     "B9": "SOS, out of scope. Never use this code again"
+  },
+  "homes": {
+    "shared": "two or more products use it, or any product may need it, like a button",
+    "kinsppl": "only Kinsppl",
+    "kinsmusic": "only Kinsmusic",
+    "map": "only the Offline Map (Bluejesus)"
   }
 }
