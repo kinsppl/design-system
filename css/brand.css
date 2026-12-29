@@ -1,7 +1,7 @@
 /* The Light and Dark switch of the design pages: two brand tiles. Not a part for products. Needs js/mode.js.
    Chosen = outline and a check, like F6 Picture Picker. The other one shows a button that says what a tap does. */
-.brands { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 16px 8px; }
-.brands button { display: grid; justify-items: center; align-content: center; gap: 16px; min-width: 0; padding: 24px 8px 16px; border: 0; border-radius: 24px; cursor: pointer; background: #fff; color: #000d33; box-shadow: 0 2px 12px rgb(0 13 51/.12); }
+.brands { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 21px 21px 8px; }
+.brands button { display: grid; justify-items: center; align-content: center; gap: 16px; min-width: 0; padding: 24px 6px 16px; border: 0; border-radius: 24px; cursor: pointer; background: #fff; color: #000d33; box-shadow: 0 2px 12px rgb(0 13 51/.12); }
 .brands button.b-dark { background: #000; color: #fff; }
 .dark-mode .brands button.b-dark { box-shadow: 0 0 0 1px #2a3040; }
 .brands button[aria-pressed="true"], .dark-mode .brands button.b-dark[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--page), 0 0 0 5px var(--navy); }
