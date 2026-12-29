@@ -429,9 +429,9 @@
     {
       "code": "M4",
       "name": "Toast",
-      "css_class": "toast",
+      "css_class": "toast, toast act",
       "tap": "no",
-      "rule": "One short message that goes away by itself",
+      "rule": "One short message that goes away by itself. With a button only to take something back (Undo)",
       "status": "from the map, waiting for yes",
       "dark": "from the map"
     },
