@@ -34,5 +34,6 @@ This repo is the only source for the parts of both brands. Read it before writin
 26. Read `rules.json` before you design a screen or write its words. It holds the rules for deciding, buttons, layout, words, behavior, pictures and each brand. After a change there, run `python3 tools/rules.py`.
 27. A new decision goes into `rules.json` in the same change that uses it, so it is never only in a chat.
 28. Never use a code again after its part is gone (`retired` in `parts.json`).
+29. An example of one brand shows only in its own mode: `only-light` for Kinsppl, `only-dark` for Bluejesus. Never show Bluejesus in light.
 
 `old/` is history. Never use it.

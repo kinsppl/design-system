@@ -1,0 +1,21 @@
+/* The Light and Dark switch of the design pages: two brand tiles. Not a part for products. Needs js/mode.js.
+   Chosen = outline and a check, like F6 Picture Picker. The other one shows a button that says what a tap does. */
+.brands { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 21px 21px 8px; }
+.brands button { display: grid; justify-items: center; align-content: center; gap: 16px; min-width: 0; padding: 24px 6px 16px; border: 0; border-radius: 24px; cursor: pointer; background: #fff; color: #000d33; box-shadow: 0 2px 12px rgb(0 13 51/.12); }
+.brands button.b-dark { background: #000; color: #fff; }
+.dark-mode .brands button.b-dark { box-shadow: 0 0 0 1px #2a3040; }
+.brands button[aria-pressed="true"], .dark-mode .brands button.b-dark[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--page), 0 0 0 5px var(--navy); }
+.brands button:focus-visible { outline: 2px solid var(--navy); outline-offset: 7px; }
+.brands img { display: block; height: 32px; width: auto; max-width: 100%; object-fit: contain; }
+.brands .say { display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 12px; border-radius: var(--round); font: var(--p-tag); white-space: nowrap; background: #000d33; color: #fff; }
+.brands .b-dark .say { background: #fff; color: #000d33; }
+.brands .say svg { width: 16px; height: 16px; }
+.brands [aria-pressed="true"] .say { background: none; color: inherit; } .brands [aria-pressed="false"] .on, .brands [aria-pressed="true"] .off { display: none; }
+/* Examples of one brand show only in its own mode */
+body:not(.dark-mode) .only-dark, .dark-mode .only-light { display: none !important; }
+
+/* Scroll button: GL1 glass, floating at the bottom right. Two chevrons down = next big section. One chevron up = back to the top. Needs js/scroll.js */
+.scroller { position: fixed; z-index: 60; right: max(16px, calc(50% - 312px)); bottom: max(24px, env(safe-area-inset-bottom)); display: grid; place-items: center; width: 56px; height: 56px; padding: 0; border-radius: 50%; }
+.gl1.scroller { position: fixed; } .scroller svg { width: 28px; height: 28px; }
+.scroller .up, .scroller.end .down { display: none; } .scroller.end .up { display: block; }
+@media (orientation: landscape) and (max-height: 560px) { .scroller { bottom: max(12px, env(safe-area-inset-bottom)); width: 48px; height: 48px; } }
