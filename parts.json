@@ -428,7 +428,7 @@
     },
     {
       "code": "F8",
-      "name": "Switch",
+      "name": "Setting Switch",
       "css_class": "switch",
       "tap": "the whole row",
       "rule": "One setting, on or off, at once",
@@ -470,6 +470,195 @@
       "rule": "First visit only. S1 in navy: logo, title, one line, B1, then the terms",
       "status": "from the map, waiting for yes",
       "dark": "same in both"
+    },
+    {
+      "code": "N1",
+      "name": "Bottom Tabs",
+      "css_class": "tabs icons",
+      "tap": "no",
+      "rule": "Pictures only, three places at most. Each has an aria-label",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "N2",
+      "name": "Live or Mine",
+      "css_class": "live-mine ring-fill",
+      "tap": "no",
+      "rule": "Only on the navy banner",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "N3",
+      "name": "Search Bar",
+      "css_class": "btn ring search-bar tap",
+      "tap": "always",
+      "rule": "Always at the bottom, over N1",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "N10",
+      "name": "Logo Pill",
+      "css_class": "logo-pill gl1 tap",
+      "tap": "always",
+      "rule": "Top left on every Kins site. Opens N11",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "N11",
+      "name": "Kins Products",
+      "css_class": "products",
+      "tap": "no",
+      "rule": "In S4. Never lists the place you are on",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "N12",
+      "name": "Footer",
+      "css_class": "foot",
+      "tap": "no",
+      "rule": "The last line of a page",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "B5",
+      "name": "Play Button",
+      "css_class": "play tap",
+      "tap": "always",
+      "rule": "Only on navy. aria-pressed true = pushed in",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "C11",
+      "name": "Navy Banner",
+      "css_class": "banner",
+      "tap": "no",
+      "rule": "What plays now, and where",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "C12",
+      "name": "Song Tile",
+      "css_class": "queue > li > song-tile",
+      "tap": "no",
+      "rule": "Pink = guest, blue = our own (auto), aria-current = playing",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "C13",
+      "name": "Request Tile",
+      "css_class": "song-tile request, li.ask.ring-fill",
+      "tap": "no",
+      "rule": "Always in the queue",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "C14",
+      "name": "Blue Card",
+      "css_class": "blue-card tap",
+      "tap": "always",
+      "rule": "Opens something. One line and a GL2 pill",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "T2",
+      "name": "Free Tag",
+      "css_class": "song-tag free",
+      "tap": "no",
+      "rule": "Only when it costs nothing",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "S4",
+      "name": "Glass Sheet",
+      "css_class": "sheet glass",
+      "tap": "no",
+      "rule": "A menu over the page",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "L3",
+      "name": "Menu Row",
+      "css_class": "menu-row tap",
+      "tap": "always",
+      "rule": "The main places in a menu sheet",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "L4",
+      "name": "Detail Rows",
+      "css_class": "details",
+      "tap": "no",
+      "rule": "Name left, value right",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "M5",
+      "name": "Voice Message",
+      "css_class": "voice",
+      "tap": "no",
+      "rule": "A guest message with its length",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "M6",
+      "name": "Added Card",
+      "css_class": "added-card",
+      "tap": "no",
+      "rule": "After a song is added. One thing to do",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "M7",
+      "name": "Loading",
+      "css_class": "ghost",
+      "tap": "no",
+      "rule": "Stands in until the real thing arrives",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "K2",
+      "name": "Notice",
+      "css_class": "notice",
+      "tap": "no",
+      "rule": "One fact and a link",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "K3",
+      "name": "Number Tile",
+      "css_class": "big-number",
+      "tap": "no",
+      "rule": "One number that matters",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
+    },
+    {
+      "code": "K4",
+      "name": "Two Tiles",
+      "css_class": "pair",
+      "tap": "no",
+      "rule": "Two short facts, side by side",
+      "status": "from Kinsmusic, waiting for yes",
+      "dark": "light only: Kinsmusic. Put it inside class km"
     }
   ],
   "states": {

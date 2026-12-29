@@ -1,6 +1,6 @@
-// B1 Ring: plays the recorded silver colours around every .btn.ring and .ringline. Same picture and timing as Kinsmusic.
+// B1 Ring: plays the recorded silver colours around every .btn.ring, .ringline and .ring-fill. Same picture and timing as Kinsmusic.
 (() => {
-  const all = document.querySelectorAll('.btn.ring, .ringline'); if (!all.length) return;
+  const all = document.querySelectorAll('.btn.ring, .ringline, .ring-fill'); if (!all.length) return;
   const img = new Image(), reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   img.onload = () => {
     const c = document.createElement('canvas'), w = c.width = img.width, h = c.height = img.height, x = c.getContext('2d');
