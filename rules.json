@@ -354,7 +354,7 @@
    "rules": [
     {
      "name": "Dark",
-     "rule": "Bluejesus is always dark. Only the map has a light choice, for bright sun.",
+     "rule": "Bluejesus is always dark. The page is navy (#000d33), never black. Only the map has a light choice, for bright sun.",
      "from": "Your map"
     },
     {

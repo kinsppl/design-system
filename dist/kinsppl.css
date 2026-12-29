@@ -261,11 +261,11 @@ h3.k-k { margin: 0 0 8px; font: var(--k-p-name); letter-spacing: -.02em; } p.k-b
 @media (max-width: 349px) { .k-logo-pill { gap: 3px; padding: 0 6px 0 10px; } .k-logo-pill img { height: 22px; } .k-queue .k-song-tile .k-pic, .k-song-tile.k-request i { width: 88px; } .k-notice { flex-wrap: wrap; } .k-box:has(> .k-live-mine + .k-live-mine) { flex-wrap: wrap; } }
 .k-dark-mode {
   color-scheme: dark; color: #fff;
-  --k-navy: #fff; --k-quiet: rgb(255 255 255/.75); --k-white: #1d2230; --k-page: #000;
+  --k-navy: #fff; --k-quiet: rgb(255 255 255/.75); --k-white: #13204d; --k-page: #000d33;
   --k-good: #4ade80; --k-good-bg: #1d4a30; --k-bad: #ff9a8f;
-  --k-fill: #2a3040; --k-lift: #39415a;
+  --k-fill: #1f2e63; --k-lift: #30427f;
   --k-shine: linear-gradient(180deg, rgb(255 255 255/.17), rgb(255 255 255/.05) 42%, rgb(255 255 255/.03) 72%, rgb(255 255 255/.1));
-  --k-glass: var(--k-shine), rgb(30 34 46/.6);
+  --k-glass: var(--k-shine), rgb(24 38 86/.6);
   --k-edge: inset 0 0 0 1px rgb(255 255 255/.16), inset 1.5px 1.5px 1px -.5px rgb(255 255 255/.55), inset -1px -1px 1px -.3px rgb(255 255 255/.3), 0 2px 10px rgb(0 0 0/.5);
   --k-wait: #ffd479; --k-wait-bg: #4a3a12; --k-bad-bg: #4a2226; --k-line: rgb(255 255 255/.16);
 }
@@ -273,33 +273,33 @@ h3.k-k { margin: 0 0 8px; font: var(--k-p-name); letter-spacing: -.02em; } p.k-b
 .k-dark-mode .k-gl1, .k-dark-mode .k-btn.k-secondary { background: var(--k-glass); box-shadow: var(--k-edge); }
 .k-dark-mode .k-gl1 { -webkit-backdrop-filter: blur(12px) saturate(140%); backdrop-filter: blur(12px) saturate(140%); }
 .k-dark-mode .k-btn.k-secondary::after, .k-dark-mode .k-gl1::before, .k-dark-mode .k-gl1::after { display: none; }
-.k-dark-mode .k-btn.k-choice[aria-pressed="true"] { background: var(--k-navy); color: #000; box-shadow: none; }
+.k-dark-mode .k-btn.k-choice[aria-pressed="true"] { background: var(--k-navy); color: #000d33; box-shadow: none; }
 .k-dark-mode .k-logo-pill { color: #fff; }
-.k-dark-mode .k-btn.k-primary { color: #000; }
+.k-dark-mode .k-btn.k-primary { color: #000d33; }
 .k-dark-mode .k-btn.k-ring { color: #000d33; background-color: #f4f4f4; }
 .k-dark-mode .k-btn.k-ring:focus-visible, .k-dark-mode .k-btn.k-ring.k-is-focus { outline-color: #fff; }
-.k-dark-mode .k-tabs { background: linear-gradient(180deg, rgb(255 255 255/.05), rgb(255 255 255/.1)), #11141d; box-shadow: inset 0 0 0 1px rgb(255 255 255/.12), inset 0 2px 6px rgb(0 0 0/.6), inset -1px -1px 1px -.3px rgb(255 255 255/.25); }
+.k-dark-mode .k-tabs { background: linear-gradient(180deg, rgb(255 255 255/.05), rgb(255 255 255/.1)), #070f2e; box-shadow: inset 0 0 0 1px rgb(255 255 255/.12), inset 0 2px 6px rgb(0 0 0/.6), inset -1px -1px 1px -.3px rgb(255 255 255/.25); }
 .k-dark-mode .k-tabs button[aria-pressed="true"], .k-dark-mode .k-tabs a[aria-current] { background: var(--k-shine), var(--k-lift); box-shadow: var(--k-edge); }
-.k-dark-mode .k-sheet:not(.k-navy) { box-shadow: 0 0 0 1px var(--k-fill); }
+.k-dark-mode .k-sheet { box-shadow: 0 0 0 1px var(--k-fill); }
 .k-dark-mode .k-sheet::before { background: rgb(255 255 255/.35); }
 .k-dark-mode .k-menu { background: var(--k-shine), var(--k-white); box-shadow: var(--k-edge); }
 .k-dark-mode .k-menu a[aria-current] { background: rgb(255 255 255/.14); }
 .k-dark-mode .k-field input { background: var(--k-fill); } .k-dark-mode .k-field input:focus-visible { background: var(--k-lift); }
 .k-dark-mode .k-sheet .k-field input { background: var(--k-white); }
 .k-dark-mode .k-ring-circle { background: linear-gradient(180deg, rgb(255 255 255/.82), rgb(255 255 255/.62)); }
-.k-dark-mode .k-switch input { background: #4b546e; } .k-dark-mode .k-switch input:checked { background: #fff; } .k-dark-mode .k-switch input:checked::after { background: #000d33; }
+.k-dark-mode .k-switch input { background: #46568f; } .k-dark-mode .k-switch input:checked { background: #fff; } .k-dark-mode .k-switch input:checked::after { background: #000d33; }
 .k-dark-mode .k-icon-row i, .k-dark-mode .k-switch i { background: var(--k-lift); color: #fff; }
-.k-dark-mode .k-toast { color: #000; }
+.k-dark-mode .k-toast { color: #000d33; }
 .k-dark-mode .k-modal { box-shadow: 0 0 0 1px var(--k-fill), 0 16px 48px rgb(0 0 0/.6); }
-.k-dark-mode .k-float { background: var(--k-shine), rgb(30 34 46/.92); box-shadow: var(--k-edge); }
+.k-dark-mode .k-float { background: var(--k-shine), rgb(24 38 86/.92); box-shadow: var(--k-edge); }
 .k-dark-mode .k-finder { background: var(--k-lift); }
 .k-dark-mode .k-tag.k-bad { color: var(--k-bad); }
 .k-dark-mode .k-or::before, .k-dark-mode .k-or::after { background: var(--k-line); }
 .k-dark-mode .k-hearts button { color: rgb(255 255 255/.3); } .k-dark-mode .k-hearts button.k-on { color: #fff; }
-.k-dark-mode .k-msg.k-me { color: #000; }
-.k-dark-mode .k-photos.k-pick button[aria-pressed=true]::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E"); }
+.k-dark-mode .k-msg.k-me { color: #000d33; }
+.k-dark-mode .k-photos.k-pick button[aria-pressed=true]::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000d33' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E"); }
 .k-dark-mode .k-lab select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); }
 .k-dark-mode .k-btn.k-google, .k-dark-mode .k-sheet.k-form .k-btn.k-google { background: #fff; }
-.k-dark-mode.k-saver { --k-glass: var(--k-shine), rgb(30 34 46/.93); }
+.k-dark-mode.k-saver { --k-glass: var(--k-shine), rgb(24 38 86/.93); }
 .k-dark-mode.k-saver .k-gl1 { -webkit-backdrop-filter: none; backdrop-filter: none; }
 .k-dark-mode.k-saver * { transition: none !important; animation: none !important; }

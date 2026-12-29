@@ -2,8 +2,8 @@
    Chosen = outline and a check, like F6 Picture Picker. The other one shows a button that says what a tap does. */
 .brands { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 21px 21px 8px; }
 .brands button { display: grid; justify-items: center; align-content: center; gap: 16px; min-width: 0; padding: 24px 6px 16px; border: 0; border-radius: 24px; cursor: pointer; background: #fff; color: #000d33; box-shadow: 0 2px 12px rgb(0 13 51/.12); }
-.brands button.b-dark { background: #000; color: #fff; }
-.dark-mode .brands button.b-dark { box-shadow: 0 0 0 1px #2a3040; }
+.brands button.b-dark { background: #000d33; color: #fff; }
+.dark-mode .brands button.b-dark { box-shadow: 0 0 0 1px #1f2e63; }
 .brands button[aria-pressed="true"], .dark-mode .brands button.b-dark[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--page), 0 0 0 5px var(--navy); }
 .brands button:focus-visible { outline: 2px solid var(--navy); outline-offset: 7px; }
 .brands img { display: block; height: 32px; width: auto; max-width: 100%; object-fit: contain; }
