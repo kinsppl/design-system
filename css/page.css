@@ -112,3 +112,9 @@ h3.k { margin: 0 0 8px; font: var(--p-name); letter-spacing: -.02em; } p.b, .she
 .sheet.navy { --navy: #fff; --quiet: rgb(255 255 255/.75); background: #000d33; color: #fff; text-align: center; } .sheet.navy::before { background: rgb(255 255 255/.3); }
 .sheet.navy .mark { display: block; width: 198px; height: 165px; margin: 4px auto 8px; } .sheet.navy .mark.bunny { width: 150px; height: auto; } .sheet.navy p { margin: 8px auto 16px; max-width: 310px; font: var(--p-body); color: var(--quiet); text-wrap: balance; }
 .sheet.navy small { display: block; margin-top: 12px; font: var(--p-help); color: var(--quiet); } .sheet.navy a { display: inline-block; margin: -4px 0; padding: 4px 0; color: #fff; text-underline-offset: 2px; } .sheet.navy .btn.ring { color: #000d33; background-color: #f4f4f4; }
+
+/* N4 with a picture over the word, as at the bottom of the map. Up to five places. */
+.tabs.both button { flex-direction: column; gap: 3px; height: 48px; min-width: 0; font: 600 12px/14px var(--font); white-space: nowrap; } .tabs.both svg { width: 22px; height: 22px; }
+/* N12 Footer with a map of the site, for a site with many pages */
+.foot-map { padding: 24px 0 0; border-top: 1px solid var(--line); color: var(--navy); } .foot-map img { display: block; height: 32px; width: auto; } .foot-map p { margin: 8px 0 24px; max-width: 28ch; font: var(--p-body); color: var(--quiet); }
+.foot-map nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; } .foot-map h3 { margin: 0 0 8px; font: var(--p-tag); letter-spacing: .02em; text-transform: uppercase; color: var(--quiet); } .foot-map a { display: block; padding: 8px 0; font: var(--p-body); color: inherit; text-decoration: none; } .foot-map .end { margin: 24px 0 0; font: var(--p-help); }

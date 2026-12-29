@@ -36,5 +36,7 @@ This repo is the only source for the parts of both brands. Read it before writin
 28. Never use a code again after its part is gone (`retired` in `parts.json`).
 29. An example of one brand shows only in its own mode: `only-light` for Kinsppl, `only-dark` for Bluejesus. Never show Bluejesus in light.
 30. Kinsmusic parts are in `css/music.css`, inside `class="km"`. They are light only. A song title or a place name that is too long uses M1 Slide.
+31. Every part has one `home` in `parts.json`: shared, kinsppl, kinsmusic or map. On `index.html` it sits in a section with the same `data-in`. A second product needs it: move it to shared, never copy it.
+32. The same part with a different look per product is one entry in the section `differs`, each look under its product name.
 
 `old/` is history. Never use it.

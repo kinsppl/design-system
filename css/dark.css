@@ -25,6 +25,9 @@
 .dark-mode .btn.secondary::after, .dark-mode .gl1::before, .dark-mode .gl1::after { display: none; }
 .dark-mode .btn.choice[aria-pressed="true"] { background: var(--navy); color: #000; box-shadow: none; }
 
+/* MAP: N10 */
+.dark-mode .logo-pill { color: #fff; }
+
 /* MAP: B4 is white with black text. B1 keeps its silver look and navy text. */
 .dark-mode .btn.primary { color: #000; }
 .dark-mode .btn.ring { color: #000d33; background-color: #f4f4f4; }

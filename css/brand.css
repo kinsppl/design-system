@@ -19,3 +19,12 @@ body:not(.dark-mode) .only-dark, .dark-mode .only-light { display: none !importa
 .gl1.scroller { position: fixed; } .scroller svg { width: 28px; height: 28px; }
 .scroller .up, .scroller.end .down { display: none; } .scroller.end .up { display: block; }
 @media (orientation: landscape) and (max-height: 560px) { .scroller { bottom: max(12px, env(safe-area-inset-bottom)); width: 48px; height: 48px; } }
+
+/* Product tabs: which product's parts to show */
+.which { padding: 8px 16px 0; } .which p { margin: 12px 0 0; text-align: center; font: var(--p-help); color: var(--quiet); }
+body[data-product="shared"] main > section[data-in]:not([data-in="shared"]), body[data-product="shared"] [data-say]:not([data-say="shared"]) { display: none; }
+body[data-product="kinsppl"] main > section[data-in]:not([data-in="kinsppl"]), body[data-product="kinsppl"] [data-say]:not([data-say="kinsppl"]) { display: none; }
+body[data-product="kinsmusic"] main > section[data-in]:not([data-in="kinsmusic"]), body[data-product="kinsmusic"] [data-say]:not([data-say="kinsmusic"]) { display: none; }
+body[data-product="map"] main > section[data-in]:not([data-in="map"]), body[data-product="map"] [data-say]:not([data-say="map"]) { display: none; }
+.used { margin: -6px 0 10px; font: var(--p-help); color: var(--quiet); } h2 + .used, .u + .used { margin-top: -6px; }
+.look { margin: 16px 0 8px; font: var(--p-tag); color: var(--quiet); }

@@ -49,6 +49,38 @@
    ]
   },
   {
+   "id": "places",
+   "name": "Where a part lives",
+   "brand": "both",
+   "rules": [
+    {
+     "name": "Start in its product",
+     "rule": "A new part starts with the one product that needs it.",
+     "from": "Research: Brad Frost, design system recipes"
+    },
+    {
+     "name": "Move it to Shared",
+     "rule": "When a second product needs it, it moves to Shared. It is never copied.",
+     "from": "Research: Brad Frost, design system recipes"
+    },
+    {
+     "name": "Same job, one entry",
+     "rule": "If a part looks different in two products, both looks sit in one entry, with the reason.",
+     "from": "Claude’s recommendation, 2026-12-29"
+    },
+    {
+     "name": "A look needs a reason",
+     "rule": "Two looks are fine when the products need different things. Without a reason, use one look.",
+     "from": "Claude’s recommendation, 2026-12-29"
+    },
+    {
+     "name": "Any product may need it",
+     "rule": "Buttons, fields, colors and text are always Shared.",
+     "from": "Claude’s recommendation, 2026-12-29"
+    }
+   ]
+  },
+  {
    "id": "buttons",
    "name": "Which button",
    "brand": "both",
