@@ -300,6 +300,14 @@
       "status": "combined by rule: use it"
     },
     {
+      "code": "F7",
+      "name": "Select",
+      "css_class": "lab > select",
+      "tap": "always",
+      "rule": "A short list of values, like a start and end time. Use F2 Choice when there are 8 or fewer",
+      "status": "combined by rule: use it"
+    },
+    {
       "code": "F6",
       "name": "Picture Picker",
       "css_class": "photos pick",
