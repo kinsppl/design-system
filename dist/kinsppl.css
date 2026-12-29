@@ -46,6 +46,9 @@
 .k-btn.k-secondary { background: var(--k-white); box-shadow: -1.33px 0 0 -.83px #a0a0a0, 1.33px 0 0 -.83px #a0a0a0, 0 0 0 .5px #d7d7d7; }
 .k-btn.k-secondary::after { content: ""; position: absolute; inset: 2px 0 1.66px; z-index: -1; border-radius: inherit; pointer-events: none; background: linear-gradient(180deg, #fdfdfd, #fafafa 2%, #f8f8f8 4.5%, #f6f6f6 8.5%, #f4f4f4 13%, #f2f2f2 18%, #f2f2f2 35%, #f4f4f4 43%, #f6f6f6 55%, #f6f6f6 83%, #f8f8f8 92%, #fafafa 96%, #fdfdfd 99%, #fefefe); }
 .k-btn.k-dark { color: var(--k-white); background: rgb(36 36 36/.46); border: 1px solid rgb(255 255 255/.16); box-shadow: inset 1.5px 1.5px 1px rgb(255 255 255/.55), inset -1px -1px 1px rgb(255 255 255/.25); -webkit-backdrop-filter: blur(16px) saturate(140%); backdrop-filter: blur(16px) saturate(140%); }
+.k-btn.k-negative { color: #fff; background: #B02A1B; } .k-btn.k-negative:active, .k-btn.k-negative.k-is-pressed { background: #8C2115; opacity: 1; }
+.k-btn.k-warning { color:#7a6b2b; background:linear-gradient(180deg,#f0edd2a1 0px,#ede8c494 1px,#ebe5bc8c 2px,#e9e3b789 3px,#e8e2b486 4px,#e7e1b084 5px,#e7e0ae82 6.5px,#e6dfab80 8px,#e6dfab80 calc(100% - 8px),#e7e0ae82 calc(100% - 6.5px),#e7e1b084 calc(100% - 5px),#e8e2b486 calc(100% - 4px),#e9e3b789 calc(100% - 3px),#ebe5bc8c calc(100% - 2px),#ede8c494 calc(100% - 1px),#f0edd2a1 calc(100% - 0px)),#fff; }
+.k-btn.k-negative:focus-visible, .k-btn.k-negative.k-is-focus { outline-color: #B02A1B; } .k-btn.k-warning:focus-visible, .k-btn.k-warning.k-is-focus { outline-color: currentColor; }
 .k-pill, .k-circle { box-sizing: border-box; display: inline-flex; flex: none; align-items: center; justify-content: center; border-radius: var(--k-round); margin: 0; white-space: nowrap; }
 .k-pill { gap: 6px; height: 34px; padding: 0 14px; font: var(--k-t-small); letter-spacing: -.16px; }
 .k-pill svg { width: 16px; height: 16px; flex: none; }

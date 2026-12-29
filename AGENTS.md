@@ -31,5 +31,8 @@ This repo is the only source for the parts of both brands. Read it before writin
 23. One part, two modes. Dark is `class="dark-mode"` on `<body>` with `css/dark.css` loaded last. The HTML and classes are the same in both. Never write a dark colour in a product, and never make a second part for dark.
 24. In dark mode the names keep their job, not their colour: `--navy` is text and the main action (white), `--white` is a raised surface (dark blue), `--page` is black. So rule 6 reads: text is white, and black on white buttons.
 25. When a part changes, change it in both modes. Check both: `python3 tools/check.py index.html` and `python3 tools/check.py --dark index.html`.
+26. Read `rules.json` before you design a screen or write its words. It holds the rules for deciding, buttons, layout, words, behavior, pictures and each brand. After a change there, run `python3 tools/rules.py`.
+27. A new decision goes into `rules.json` in the same change that uses it, so it is never only in a chat.
+28. Never use a code again after its part is gone (`retired` in `parts.json`).
 
 `old/` is history. Never use it.

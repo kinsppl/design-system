@@ -328,6 +328,24 @@
       "dark": "from the map"
     },
     {
+      "code": "B11",
+      "name": "Negative",
+      "css_class": "btn negative tap",
+      "tap": "always a button",
+      "rule": "Filled red. Only the last step before something is gone for good",
+      "status": "from the map, waiting for yes",
+      "dark": "same in both"
+    },
+    {
+      "code": "B12",
+      "name": "Warning",
+      "css_class": "btn warning tap",
+      "tap": "always a button",
+      "rule": "Amber. Only to repair something broken",
+      "status": "from the map, waiting for yes",
+      "dark": "same in both"
+    },
+    {
       "code": "P3",
       "name": "Photo Tiles",
       "css_class": "photos",
@@ -436,7 +454,7 @@
       "dark": "from the map"
     },
     {
-      "code": "B9",
+      "code": "B10",
       "name": "Ring Circle",
       "css_class": "ring-circle gl1 tap",
       "tap": "always a button",
@@ -464,5 +482,8 @@
     "light": "no class. Kinsppl",
     "dark": "class=\"dark-mode\" on body, css/dark.css loaded last. Bluejesus",
     "low power": "class=\"dark-mode saver\""
+  },
+  "retired": {
+    "B9": "SOS, out of scope. Never use this code again"
   }
 }

@@ -104,7 +104,7 @@ h3.k { margin: 0 0 8px; font: var(--p-name); letter-spacing: -.02em; } p.b, .she
 .toast { box-sizing: border-box; width: max-content; max-width: 100%; padding: 12px 20px; border-radius: 24px; background: var(--navy); color: var(--white); font: var(--p-body); box-shadow: 0 8px 24px rgb(0 0 0/.28); }
 /* with one button, to take it back (Undo) */
 .toast.act { display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 20px; } .toast button { height: 44px; padding: 0 16px; border: 0; border-radius: var(--round); background: rgb(127 134 152/.22); color: inherit; font: 600 15px/1 var(--font); }
-/* B9 Ring Circle: B1's moving ring around a round picture. The one special thing on the page. Needs js/ring.js */
+/* B10 Ring Circle: B1's moving ring around a round picture. The one special thing on the page. Needs js/ring.js */
 .ring-circle { position: relative; box-sizing: border-box; display: block; width: 60px; height: 60px; padding: 0; border: 0; border-radius: 50%; }
 .ring-circle img { display: block; width: 100%; height: 100%; border-radius: 50%; -webkit-clip-path: circle(27px); clip-path: circle(27px); }
 .ringline { position: absolute; inset: 0; border-radius: inherit; padding: 3px; background: var(--ring, conic-gradient(#999, #eee, #888, #ddd, #999)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); pointer-events: none; }

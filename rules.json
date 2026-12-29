@@ -1,0 +1,383 @@
+{
+ "note": "The one place for design rules. The page rules/index.html is made from this file: python3 tools/rules.py. Rules for code are in AGENTS.md and win if two rules disagree.",
+ "groups": [
+  {
+   "id": "deciding",
+   "name": "Deciding",
+   "brand": "both",
+   "rules": [
+    {
+     "name": "Approved wins",
+     "rule": "What Jaywhy approved stays. Never change approved words or behavior without asking.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Keep his layout",
+     "rule": "On a page Jaywhy designed, keep the layout and change only the parts.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Two versions",
+     "rule": "Only the designer has it: keep hers, in this style. Nobody has it: the simplest one for the guest.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Facts, not feelings",
+     "rule": "A page is right when the check passes, not when it feels right.",
+     "from": "Your decision"
+    },
+    {
+     "name": "No rule yet",
+     "rule": "Use what is already approved, then published standards. Then write the answer here, so it is decided once.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Ask why first",
+     "rule": "Before removing something, work out why it was put there.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Smallest change first",
+     "rule": "Try spacing, then size or weight, then color, then a soft shadow. One change at a time.",
+     "from": "Visual design guide"
+    },
+    {
+     "name": "Start from real screens",
+     "rule": "Look at how two or three known companies solved the same screen. Do not invent.",
+     "from": "Your design skill"
+    }
+   ]
+  },
+  {
+   "id": "buttons",
+   "name": "Which button",
+   "brand": "both",
+   "rules": [
+    {
+     "name": "B4 Primary",
+     "rule": "The main thing to do. One on a screen.",
+     "from": "Your decision"
+    },
+    {
+     "name": "B1 Ring",
+     "rule": "The one special moment, like signing up. Never for deleting.",
+     "from": "Your decision"
+    },
+    {
+     "name": "B2 Secondary",
+     "rule": "Everything else.",
+     "from": "Your decision"
+    },
+    {
+     "name": "B6 Dark Glass",
+     "rule": "The secondary button on a colored card.",
+     "from": "Your decision"
+    },
+    {
+     "name": "B8 Danger",
+     "rule": "The first tap of cancel, leave, delete or report: a red word.",
+     "from": "Your map"
+    },
+    {
+     "name": "B11 Negative",
+     "rule": "Filled red. Only the last step, when something is gone for good. Keep it sits beside it.",
+     "from": "Your map"
+    },
+    {
+     "name": "B12 Warning",
+     "rule": "Amber. Only to repair something that is broken.",
+     "from": "Your map"
+    },
+    {
+     "name": "Labels",
+     "rule": "One to three words. Say what happens: a verb and a thing. The line above and the button promise the same.",
+     "from": "Your design skill"
+    }
+   ]
+  },
+  {
+   "id": "layout",
+   "name": "Layout",
+   "brand": "both",
+   "rules": [
+    {
+     "name": "Main button last",
+     "rule": "Nothing goes below it. The one exception is the terms line on S3 Welcome Sheet.",
+     "from": "Your design skill"
+    },
+    {
+     "name": "One line",
+     "rule": "Titles, buttons and short lines fit on one line on a 360 px phone.",
+     "from": "Your design skill"
+    },
+    {
+     "name": "Few sizes",
+     "rule": "Two or three text sizes in one view. The most important thing is the biggest.",
+     "from": "Visual design guide"
+    },
+    {
+     "name": "Separate with space",
+     "rule": "Use space, a fill or a soft shadow before a line.",
+     "from": "Visual design guide"
+    },
+    {
+     "name": "No outlines",
+     "rule": "Cards and tiles use a fill. The white frame around a photo is the exception.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Closer means related",
+     "rule": "Things that belong together sit closer than things that do not.",
+     "from": "Visual design guide"
+    },
+    {
+     "name": "Sideways too",
+     "rule": "Every screen and sheet also works on a phone held sideways.",
+     "from": "Your decision"
+    },
+    {
+     "name": "No box by itself",
+     "rule": "Opening a sheet never puts a focus box on a button. The outline is only for keyboards.",
+     "from": "Your decision"
+    },
+    {
+     "name": "One element, two jobs",
+     "rule": "Combine two elements when one can do both. Every element earns its place.",
+     "from": "Your design skill"
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "name": "Words",
+   "brand": "both",
+   "rules": [
+    {
+     "name": "Plain English",
+     "rule": "Short words for people who read English as a second language. No idioms.",
+     "from": "Your design skill"
+    },
+    {
+     "name": "Their words",
+     "rule": "Use the word people say, like song. Never a database word, like request.",
+     "from": "Your design skill"
+    },
+    {
+     "name": "One new fact",
+     "rule": "Each line adds something new. No word is repeated.",
+     "from": "Your design skill"
+    },
+    {
+     "name": "One story",
+     "rule": "The lines read as one story, from the title to the button.",
+     "from": "Your design skill"
+    },
+    {
+     "name": "Sentence case",
+     "rule": "Buttons, titles and labels start with one capital letter.",
+     "from": "Your Claude design system"
+    },
+    {
+     "name": "Link the legal pages",
+     "rule": "Privacy Policy and Terms are always links to the real pages.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Never cut words",
+     "rule": "No three dots. A long title moves up (M3). A long line slides (M1).",
+     "from": "Your decision"
+    }
+   ]
+  },
+  {
+   "id": "behavior",
+   "name": "Behavior",
+   "brand": "both",
+   "rules": [
+    {
+     "name": "Automatic stays automatic",
+     "rule": "Never give a person work the system can do.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Every button works",
+     "rule": "A button that leads nowhere is not there.",
+     "from": "Your decision"
+    },
+    {
+     "name": "No empty pages",
+     "rule": "A choice with no results is off.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Hide only what you must",
+     "rule": "Hide or blur only what a policy requires. The rest keeps working.",
+     "from": "Your design skill"
+    },
+    {
+     "name": "Big enough to tap",
+     "rule": "The finger area is at least 44 px, even when the button looks smaller.",
+     "from": "Your Claude design system"
+    },
+    {
+     "name": "Easy to read",
+     "rule": "Text contrast is at least 4.5. Color is never the only sign: say it in a word too.",
+     "from": "Visual design guide"
+    },
+    {
+     "name": "Little movement",
+     "rule": "Motion stops when the phone asks for less, and in low power.",
+     "from": "Your map"
+    }
+   ]
+  },
+  {
+   "id": "pictures",
+   "name": "Logos, icons and pictures",
+   "brand": "both",
+   "rules": [
+    {
+     "name": "Logos",
+     "rule": "Never recolor, stretch, outline or retype a logo.",
+     "from": "Your Claude design system"
+    },
+    {
+     "name": "Icons",
+     "rule": "Simple lines, 2 px, round ends. Few details, clear when small.",
+     "from": "Your Claude design system"
+    },
+    {
+     "name": "Words on a photo",
+     "rule": "Put a soft dark shade or glass behind them. Never over a face.",
+     "from": "Visual design guide"
+    },
+    {
+     "name": "Shadows",
+     "rule": "Soft, light, slightly down. Only to lift something off a busy background.",
+     "from": "Visual design guide"
+    }
+   ]
+  },
+  {
+   "id": "kinsppl",
+   "name": "Only Kinsppl",
+   "brand": "kinsppl",
+   "rules": [
+    {
+     "name": "Light",
+     "rule": "Kinsppl is light. The logo pill and its menu use the light glass.",
+     "from": "Your decision"
+    },
+    {
+     "name": "The name",
+     "rule": "Always Kinsppl.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Friendly, never dating",
+     "rule": "Strictly platonic in words, pictures and examples.",
+     "from": "Your Claude design system"
+    },
+    {
+     "name": "Hearts, never stars",
+     "rule": "Hearts save, and hearts rate.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Starting price",
+     "rule": "Never a price per hour.",
+     "from": "Your decision"
+    },
+    {
+     "name": "No made-up content",
+     "rule": "The live site shows only real people, experiences, ratings and times.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Seven days",
+     "rule": "A booking is up to 7 days ahead, and at least 24 hours before it starts.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Refund",
+     "rule": "Free to cancel until 24 hours before the start. Full price after that.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Safety lines stay",
+     "rule": "Meet in public places, no contact details in chat, show the PIN only in person.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Sheets on Kinsmusic",
+     "rule": "A sheet ends with a Close button. The song details sheet is the exception.",
+     "from": "Your decision"
+    }
+   ]
+  },
+  {
+   "id": "bluejesus",
+   "name": "Only Bluejesus",
+   "brand": "bluejesus",
+   "rules": [
+    {
+     "name": "Dark",
+     "rule": "Bluejesus is always dark. Only the map has a light choice, for bright sun.",
+     "from": "Your map"
+    },
+    {
+     "name": "The name",
+     "rule": "One word: Bluejesus.",
+     "from": "Your decision"
+    },
+    {
+     "name": "No sign up",
+     "rule": "No accounts. Leaving an email is never called signing up.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Works with no internet",
+     "rule": "Everything a person needs in a blackout is saved on the phone.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Low power",
+     "rule": "No blur and no movement. Use dark-mode saver.",
+     "from": "Your map"
+    }
+   ]
+  },
+  {
+   "id": "before",
+   "name": "Before showing it",
+   "brand": "both",
+   "rules": [
+    {
+     "name": "Run the check",
+     "rule": "Light and dark both say PASS.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Look closely",
+     "rule": "Zoom in to 300% and check every edge, shadow and crop. Then look at real phone size.",
+     "from": "Visual design guide"
+    },
+    {
+     "name": "Look on an iPhone",
+     "rule": "Safari can show things differently from Chrome.",
+     "from": "Your decision"
+    },
+    {
+     "name": "Take one thing away",
+     "rule": "Ask what can be removed.",
+     "from": "Visual design guide"
+    },
+    {
+     "name": "Compare",
+     "rule": "Put it next to the last approved version. Is it better, or only different?",
+     "from": "Visual design guide"
+    }
+   ]
+  }
+ ]
+}
